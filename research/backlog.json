@@ -294,8 +294,8 @@
    "demand": 9,
    "visual": 7,
    "ctr": 9,
-   "trend_bonus": 3,
-   "score": 87.0,
+   "trend_bonus": 4,
+   "score": 88.0,
    "verified": false,
    "status": "idea",
    "job": null,
@@ -782,6 +782,21 @@
    "rank": 52
   },
   {
+   "key": "learn any language with ai conversations",
+   "tool": "Study",
+   "topic": "Learn any language with AI conversations",
+   "pain_hook": "Not speaking after months",
+   "demand": 8,
+   "visual": 7,
+   "ctr": 8,
+   "trend_bonus": 4,
+   "score": 81.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 53
+  },
+  {
    "key": "build a personal research assistant from 20 sources",
    "tool": "NotebookLM",
    "topic": "Build a personal research assistant from 20 sources",
@@ -794,7 +809,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "key": "gemini deep research for a full report",
@@ -809,7 +824,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "key": "gemini for sheets formulas",
@@ -824,7 +839,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "key": "shopping and travel planning with ai",
@@ -839,7 +854,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "key": "clone your voice for narration",
@@ -854,7 +869,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "key": "ai voiceover for faceless videos",
@@ -869,7 +884,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "key": "make a song from a text prompt",
@@ -884,7 +899,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "key": "notion ai second brain setup",
@@ -899,7 +914,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "key": "run ai locally for free with ollama",
@@ -914,7 +929,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "key": "win upwork proposals with ai",
@@ -925,21 +940,6 @@
    "visual": 7,
    "ctr": 9,
    "trend_bonus": 0,
-   "score": 80.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 62
-  },
-  {
-   "key": "learn any language with ai conversations",
-   "tool": "Study",
-   "topic": "Learn any language with AI conversations",
-   "pain_hook": "Not speaking after months",
-   "demand": 8,
-   "visual": 7,
-   "ctr": 8,
-   "trend_bonus": 3,
    "score": 80.0,
    "verified": false,
    "status": "idea",

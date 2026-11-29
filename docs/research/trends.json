@@ -263,6 +263,39 @@
    "brands": {
     "google": 2
    }
+  },
+  {
+   "date": "2026-11-29",
+   "words": {
+    "chatgpt": 18,
+    "full": 13,
+    "tutorial": 11,
+    "claude": 10,
+    "learn": 10,
+    "tools": 9,
+    "guide": 9,
+    "beginner": 9,
+    "minutes": 8,
+    "build": 8,
+    "complete": 8,
+    "automation": 8,
+    "course": 7,
+    "beginners": 7,
+    "codes": 6,
+    "use": 6,
+    "agent": 6,
+    "using": 5,
+    "coding": 5,
+    "best": 5,
+    "free": 5,
+    "agents": 5,
+    "create": 5,
+    "explained": 5,
+    "studytips": 4
+   },
+   "brands": {
+    "google": 3
+   }
   }
  ],
  "rising": {
@@ -270,150 +303,163 @@
    "rising": [
     {
      "name": "chatgpt",
-     "now": 140,
-     "before": 16,
-     "change": 124
+     "now": 141,
+     "before": 33,
+     "change": 108
     },
     {
      "name": "claude",
-     "now": 83,
-     "before": 11,
-     "change": 72
+     "now": 80,
+     "before": 24,
+     "change": 56
     },
     {
      "name": "full",
      "now": 81,
-     "before": 14,
-     "change": 67
+     "before": 27,
+     "change": 54
     },
     {
      "name": "tutorial",
-     "now": 72,
-     "before": 10,
-     "change": 62
+     "now": 73,
+     "before": 20,
+     "change": 53
     },
     {
      "name": "beginner",
-     "now": 59,
-     "before": 7,
-     "change": 52
-    },
-    {
-     "name": "learn",
-     "now": 59,
-     "before": 8,
-     "change": 51
-    },
-    {
-     "name": "guide",
-     "now": 57,
-     "before": 7,
-     "change": 50
-    },
-    {
-     "name": "tools",
-     "now": 56,
-     "before": 7,
-     "change": 49
-    },
-    {
-     "name": "complete",
-     "now": 53,
-     "before": 6,
+     "now": 61,
+     "before": 14,
      "change": 47
     },
     {
-     "name": "automation",
-     "now": 51,
-     "before": 7,
+     "name": "learn",
+     "now": 61,
+     "before": 16,
+     "change": 45
+    },
+    {
+     "name": "tools",
+     "now": 58,
+     "before": 14,
      "change": 44
+    },
+    {
+     "name": "complete",
+     "now": 55,
+     "before": 12,
+     "change": 43
+    },
+    {
+     "name": "guide",
+     "now": 58,
+     "before": 15,
+     "change": 43
+    },
+    {
+     "name": "automation",
+     "now": 53,
+     "before": 13,
+     "change": 40
+    },
+    {
+     "name": "build",
+     "now": 51,
+     "before": 12,
+     "change": 39
     },
     {
      "name": "course",
      "now": 50,
-     "before": 8,
-     "change": 42
-    },
-    {
-     "name": "create",
-     "now": 48,
-     "before": 7,
-     "change": 41
+     "before": 15,
+     "change": 35
     }
    ],
-   "falling": [],
+   "falling": [
+    {
+     "name": "people",
+     "now": 0,
+     "before": 8,
+     "change": -8
+    },
+    {
+     "name": "hacks",
+     "now": 0,
+     "before": 8,
+     "change": -8
+    }
+   ],
    "steady": [
     {
      "name": "chatgpt",
-     "now": 140,
-     "before": 16,
-     "change": 124
-    },
-    {
-     "name": "claude",
-     "now": 83,
-     "before": 11,
-     "change": 72
+     "now": 141,
+     "before": 33,
+     "change": 108
     },
     {
      "name": "full",
      "now": 81,
-     "before": 14,
-     "change": 67
+     "before": 27,
+     "change": 54
+    },
+    {
+     "name": "claude",
+     "now": 80,
+     "before": 24,
+     "change": 56
     },
     {
      "name": "tutorial",
-     "now": 72,
-     "before": 10,
-     "change": 62
+     "now": 73,
+     "before": 20,
+     "change": 53
     },
     {
      "name": "beginner",
-     "now": 59,
-     "before": 7,
-     "change": 52
-    },
-    {
-     "name": "learn",
-     "now": 59,
-     "before": 8,
-     "change": 51
-    },
-    {
-     "name": "guide",
-     "now": 57,
-     "before": 7,
-     "change": 50
-    },
-    {
-     "name": "tools",
-     "now": 56,
-     "before": 7,
-     "change": 49
-    },
-    {
-     "name": "complete",
-     "now": 53,
-     "before": 6,
+     "now": 61,
+     "before": 14,
      "change": 47
     },
     {
-     "name": "automation",
-     "now": 51,
-     "before": 7,
+     "name": "learn",
+     "now": 61,
+     "before": 16,
+     "change": 45
+    },
+    {
+     "name": "tools",
+     "now": 58,
+     "before": 14,
      "change": 44
+    },
+    {
+     "name": "guide",
+     "now": 58,
+     "before": 15,
+     "change": 43
+    },
+    {
+     "name": "complete",
+     "now": 55,
+     "before": 12,
+     "change": 43
+    },
+    {
+     "name": "automation",
+     "now": 53,
+     "before": 13,
+     "change": 40
+    },
+    {
+     "name": "build",
+     "now": 51,
+     "before": 12,
+     "change": 39
     },
     {
      "name": "course",
      "now": 50,
-     "before": 8,
-     "change": 42
-    },
-    {
-     "name": "create",
-     "now": 48,
-     "before": 7,
-     "change": 41
+     "before": 15,
+     "change": 35
     }
    ]
   },
@@ -421,48 +467,48 @@
    "rising": [
     {
      "name": "google",
-     "now": 12,
-     "before": 1,
-     "change": 11
+     "now": 14,
+     "before": 2,
+     "change": 12
     }
    ],
    "falling": [],
    "steady": [
     {
      "name": "google",
-     "now": 12,
-     "before": 1,
-     "change": 11
+     "now": 14,
+     "before": 2,
+     "change": 12
     }
    ]
   }
  },
  "patterns": {
   "shorts": {
-   "count": 28,
-   "question": 0.0,
-   "why_how": 0.11,
-   "number": 0.54,
+   "count": 29,
+   "question": 0.03,
+   "why_how": 0.1,
+   "number": 0.52,
    "money": 0.0,
-   "caps_word": 0.18,
-   "emoji": 0.57,
-   "brand": 0.04,
-   "median_seconds": 46,
+   "caps_word": 0.17,
+   "emoji": 0.66,
+   "brand": 0.07,
+   "median_seconds": 47,
    "median_words": 10
   },
   "long": {
    "count": 60,
-   "question": 0.07,
-   "why_how": 0.23,
-   "number": 0.55,
+   "question": 0.05,
+   "why_how": 0.27,
+   "number": 0.57,
    "money": 0.0,
-   "caps_word": 0.23,
-   "emoji": 0.05,
+   "caps_word": 0.22,
+   "emoji": 0.03,
    "brand": 0.02,
-   "median_seconds": 1232,
+   "median_seconds": 1221,
    "median_words": 10
   }
  },
- "days_of_memory": 8,
- "updated": "2026-11-28T08:42:30Z"
+ "days_of_memory": 9,
+ "updated": "2026-11-29T08:22:09Z"
 }

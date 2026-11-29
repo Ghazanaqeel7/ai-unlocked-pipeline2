@@ -1,36 +1,52 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "dossier": {
-    "tool": "Canva",
-    "topic": "Canva AI: a week of posts in 20 minutes",
-    "pain_hook": "Social posts take forever",
+    "tool": "ChatGPT",
+    "topic": "Prompt pattern that stops generic answers",
+    "pain_hook": "ChatGPT keeps giving boring answers",
     "evidence": [
       {
-        "title": "This secret Canva tool is insane 😳 #canva #students",
-        "views": 986407,
-        "channel": "Luis Urrutia"
+        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
+        "views": 2327876,
+        "channel": "Sruthified"
       },
       {
-        "title": "Canva AI: A Week of Posts in One Sitting"
+        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
+        "views": 1597269,
+        "channel": "Rise Mind Tube"
       },
       {
-        "title": "Social posts take forever (fix it in Canva)"
+        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
+        "views": 1348456,
+        "channel": "Rise Mind Tube"
       },
       {
-        "title": "Canva workflow, day 2/7: brand voice"
+        "title": "They put ChatGPT in a calculator..",
+        "views": 15496108,
+        "channel": "CarterPCs"
+      },
+      {
+        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
+        "views": 226965,
+        "channel": "Vijay Tiwari"
+      },
+      {
+        "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
+        "views": 338683,
+        "channel": "Vikas Thakur"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sat 28 Nov",
-      "date": "2026-11-28",
+      "day": "Sun 29 Nov",
+      "date": "2026-11-29",
       "status": "planned",
-      "package": "d2",
-      "backlog_key": "canva ai a week of posts in 20 minutes",
-      "why": "Backlog #2 score 93.0 (demand 9, visual 10, pain-CTR 9)",
-      "long_title": "Canva AI: a week of posts in 20 minutes",
+      "package": "d3",
+      "backlog_key": "prompt pattern that stops generic answers",
+      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
+      "long_title": "Prompt pattern that stops generic answers",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -45,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Canva AI: a week of posts in 20 minutes",
-      "angle": "Full walkthrough: from the pain ('Social posts take forever') to a working result",
-      "title": "Canva AI: a week of posts in 20 minutes"
+      "topic": "Prompt pattern that stops generic answers",
+      "angle": "Full walkthrough: from the pain ('ChatGPT keeps giving boring answers') to a working result",
+      "title": "Prompt pattern that stops generic answers"
     },
     {
-      "day": "Sat 28 Nov",
-      "date": "2026-11-28",
+      "day": "Sun 29 Nov",
+      "date": "2026-11-29",
       "status": "planned",
-      "package": "d2",
-      "backlog_key": "canva ai a week of posts in 20 minutes",
-      "why": "Backlog #2 score 93.0 (demand 9, visual 10, pain-CTR 9)",
-      "long_title": "Canva AI: a week of posts in 20 minutes",
+      "package": "d3",
+      "backlog_key": "prompt pattern that stops generic answers",
+      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
+      "long_title": "Prompt pattern that stops generic answers",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -67,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Canva AI: a week of posts in 20 minutes",
-      "angle": "Pain-point hook: Social posts take forever",
-      "title": "Social posts take forever",
-      "related_video_title": "Canva AI: a week of posts in 20 minutes"
+      "topic": "Prompt pattern that stops generic answers",
+      "angle": "Pain-point hook: ChatGPT keeps giving boring answers",
+      "title": "ChatGPT keeps giving boring answers",
+      "related_video_title": "Prompt pattern that stops generic answers"
     },
     {
-      "day": "Sat 28 Nov",
-      "date": "2026-11-28",
+      "day": "Sun 29 Nov",
+      "date": "2026-11-29",
       "status": "planned",
-      "package": "d2",
-      "backlog_key": "canva ai a week of posts in 20 minutes",
-      "why": "Backlog #2 score 93.0 (demand 9, visual 10, pain-CTR 9)",
-      "long_title": "Canva AI: a week of posts in 20 minutes",
+      "package": "d3",
+      "backlog_key": "prompt pattern that stops generic answers",
+      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
+      "long_title": "Prompt pattern that stops generic answers",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -90,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Canva 7-day workflow: day 2/7 of the series",
-      "angle": "One repeatable Canva workflow step, day 2 of 7",
-      "title": "Canva workflow, day 2/7",
-      "related_video_title": "Canva AI: a week of posts in 20 minutes"
+      "topic": "ChatGPT 7-day workflow: day 3/7 of the series",
+      "angle": "One repeatable ChatGPT workflow step, day 3 of 7",
+      "title": "ChatGPT workflow, day 3/7",
+      "related_video_title": "Prompt pattern that stops generic answers"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
