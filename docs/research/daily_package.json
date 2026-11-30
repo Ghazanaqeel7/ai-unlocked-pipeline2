@@ -1,52 +1,21 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "dossier": {
-    "tool": "ChatGPT",
-    "topic": "Prompt pattern that stops generic answers",
-    "pain_hook": "ChatGPT keeps giving boring answers",
-    "evidence": [
-      {
-        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2327876,
-        "channel": "Sruthified"
-      },
-      {
-        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 1597269,
-        "channel": "Rise Mind Tube"
-      },
-      {
-        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
-        "views": 1348456,
-        "channel": "Rise Mind Tube"
-      },
-      {
-        "title": "They put ChatGPT in a calculator..",
-        "views": 15496108,
-        "channel": "CarterPCs"
-      },
-      {
-        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 226965,
-        "channel": "Vijay Tiwari"
-      },
-      {
-        "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
-        "views": 338683,
-        "channel": "Vikas Thakur"
-      }
-    ],
+    "tool": "NotebookLM",
+    "topic": "Turn one PDF into a podcast, slide deck and mind map",
+    "pain_hook": "You read 50 pages and remember nothing",
+    "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sun 29 Nov",
-      "date": "2026-11-29",
+      "day": "Mon 30 Nov",
+      "date": "2026-11-30",
       "status": "planned",
-      "package": "d3",
-      "backlog_key": "prompt pattern that stops generic answers",
-      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
-      "long_title": "Prompt pattern that stops generic answers",
+      "package": "d4",
+      "backlog_key": "turn one pdf into a podcast slide deck and mind map",
+      "why": "Backlog #4 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "Turn one PDF into a podcast, slide deck and mind map",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Prompt pattern that stops generic answers",
-      "angle": "Full walkthrough: from the pain ('ChatGPT keeps giving boring answers') to a working result",
-      "title": "Prompt pattern that stops generic answers"
+      "topic": "Turn one PDF into a podcast, slide deck and mind map",
+      "angle": "Full walkthrough: from the pain ('You read 50 pages and remember nothing') to a working result",
+      "title": "Turn one PDF into a podcast, slide deck and mind map"
     },
     {
-      "day": "Sun 29 Nov",
-      "date": "2026-11-29",
+      "day": "Mon 30 Nov",
+      "date": "2026-11-30",
       "status": "planned",
-      "package": "d3",
-      "backlog_key": "prompt pattern that stops generic answers",
-      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
-      "long_title": "Prompt pattern that stops generic answers",
+      "package": "d4",
+      "backlog_key": "turn one pdf into a podcast slide deck and mind map",
+      "why": "Backlog #4 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "Turn one PDF into a podcast, slide deck and mind map",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Prompt pattern that stops generic answers",
-      "angle": "Pain-point hook: ChatGPT keeps giving boring answers",
-      "title": "ChatGPT keeps giving boring answers",
-      "related_video_title": "Prompt pattern that stops generic answers"
+      "topic": "Turn one PDF into a podcast, slide deck and mind map",
+      "angle": "Pain-point hook: You read 50 pages and remember nothing",
+      "title": "You read 50 pages and remember nothing",
+      "related_video_title": "Turn one PDF into a podcast, slide deck and mind map"
     },
     {
-      "day": "Sun 29 Nov",
-      "date": "2026-11-29",
+      "day": "Mon 30 Nov",
+      "date": "2026-11-30",
       "status": "planned",
-      "package": "d3",
-      "backlog_key": "prompt pattern that stops generic answers",
-      "why": "Backlog #3 score 91.0 (demand 10, visual 8, pain-CTR 9)",
-      "long_title": "Prompt pattern that stops generic answers",
+      "package": "d4",
+      "backlog_key": "turn one pdf into a podcast slide deck and mind map",
+      "why": "Backlog #4 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "Turn one PDF into a podcast, slide deck and mind map",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "ChatGPT 7-day workflow: day 3/7 of the series",
-      "angle": "One repeatable ChatGPT workflow step, day 3 of 7",
-      "title": "ChatGPT workflow, day 3/7",
-      "related_video_title": "Prompt pattern that stops generic answers"
+      "topic": "NotebookLM 7-day workflow: day 4/7 of the series",
+      "angle": "One repeatable NotebookLM workflow step, day 4 of 7",
+      "title": "NotebookLM workflow, day 4/7",
+      "related_video_title": "Turn one PDF into a podcast, slide deck and mind map"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."

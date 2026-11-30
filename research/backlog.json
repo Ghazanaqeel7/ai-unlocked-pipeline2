@@ -197,6 +197,21 @@
    "rank": 13
   },
   {
+   "key": "ai study plan from your syllabus",
+   "tool": "Study",
+   "topic": "AI study plan from your syllabus",
+   "pain_hook": "Exams and no plan",
+   "demand": 9,
+   "visual": 7,
+   "ctr": 9,
+   "trend_bonus": 5,
+   "score": 89.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 14
+  },
+  {
    "key": "turn a messy brain dump into a clean plan",
    "tool": "ChatGPT",
    "topic": "Turn a messy brain dump into a clean plan",
@@ -209,7 +224,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 14
+   "rank": 15
   },
   {
    "key": "use chatgpt to negotiate a bill or salary",
@@ -224,7 +239,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 15
+   "rank": 16
   },
   {
    "key": "claude projects for long documents",
@@ -239,7 +254,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 16
+   "rank": 17
   },
   {
    "key": "write like you with claude styles",
@@ -254,7 +269,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 17
+   "rank": 18
   },
   {
    "key": "claude code for non developers",
@@ -269,7 +284,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 18
+   "rank": 19
   },
   {
    "key": "review a contract with claude before you sign",
@@ -280,21 +295,6 @@
    "visual": 7,
    "ctr": 9,
    "trend_bonus": 8,
-   "score": 88.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 19
-  },
-  {
-   "key": "ai study plan from your syllabus",
-   "tool": "Study",
-   "topic": "AI study plan from your syllabus",
-   "pain_hook": "Exams and no plan",
-   "demand": 9,
-   "visual": 7,
-   "ctr": 9,
-   "trend_bonus": 4,
    "score": 88.0,
    "verified": false,
    "status": "idea",
@@ -722,6 +722,21 @@
    "rank": 48
   },
   {
+   "key": "learn any language with ai conversations",
+   "tool": "Study",
+   "topic": "Learn any language with AI conversations",
+   "pain_hook": "Not speaking after months",
+   "demand": 8,
+   "visual": 7,
+   "ctr": 8,
+   "trend_bonus": 5,
+   "score": 82.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 49
+  },
+  {
    "key": "restore old family photos with ai",
    "tool": "Image",
    "topic": "Restore old family photos with AI",
@@ -734,7 +749,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "key": "make chatgpt critique your work harshly",
@@ -749,7 +764,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "key": "analyse pdfs and charts with claude",
@@ -764,7 +779,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "key": "automate weekly reports with claude",
@@ -775,21 +790,6 @@
    "visual": 7,
    "ctr": 8,
    "trend_bonus": 8,
-   "score": 81.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 52
-  },
-  {
-   "key": "learn any language with ai conversations",
-   "tool": "Study",
-   "topic": "Learn any language with AI conversations",
-   "pain_hook": "Not speaking after months",
-   "demand": 8,
-   "visual": 7,
-   "ctr": 8,
-   "trend_bonus": 4,
    "score": 81.0,
    "verified": false,
    "status": "idea",
