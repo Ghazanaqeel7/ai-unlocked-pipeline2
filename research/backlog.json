@@ -107,6 +107,21 @@
    "rank": 7
   },
   {
+   "key": "ai study plan from your syllabus",
+   "tool": "Study",
+   "topic": "AI study plan from your syllabus",
+   "pain_hook": "Exams and no plan",
+   "demand": 9,
+   "visual": 7,
+   "ctr": 9,
+   "trend_bonus": 7,
+   "score": 91.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 8
+  },
+  {
    "key": "turn one pdf into a podcast slide deck and mind map",
    "tool": "NotebookLM",
    "topic": "Turn one PDF into a podcast, slide deck and mind map",
@@ -119,7 +134,7 @@
    "verified": false,
    "status": "scheduled",
    "job": null,
-   "rank": 8
+   "rank": 9
   },
   {
    "key": "build an app with cursor in one hour",
@@ -134,7 +149,7 @@
    "verified": false,
    "status": "scheduled",
    "job": null,
-   "rank": 9
+   "rank": 10
   },
   {
    "key": "capcut ai captions and auto cut",
@@ -149,7 +164,7 @@
    "verified": false,
    "status": "scheduled",
    "job": null,
-   "rank": 10
+   "rank": 11
   },
   {
    "key": "ai formulas that replace hours of excel",
@@ -164,7 +179,7 @@
    "verified": false,
    "status": "scheduled",
    "job": null,
-   "rank": 11
+   "rank": 12
   },
   {
    "key": "build your own ai agent without code",
@@ -179,7 +194,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 12
+   "rank": 13
   },
   {
    "key": "use memory and custom instructions properly",
@@ -190,21 +205,6 @@
    "visual": 7,
    "ctr": 8,
    "trend_bonus": 8,
-   "score": 89.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 13
-  },
-  {
-   "key": "ai study plan from your syllabus",
-   "tool": "Study",
-   "topic": "AI study plan from your syllabus",
-   "pain_hook": "Exams and no plan",
-   "demand": 9,
-   "visual": 7,
-   "ctr": 9,
-   "trend_bonus": 5,
    "score": 89.0,
    "verified": false,
    "status": "idea",
@@ -527,6 +527,21 @@
    "rank": 35
   },
   {
+   "key": "learn any language with ai conversations",
+   "tool": "Study",
+   "topic": "Learn any language with AI conversations",
+   "pain_hook": "Not speaking after months",
+   "demand": 8,
+   "visual": 7,
+   "ctr": 8,
+   "trend_bonus": 7,
+   "score": 84.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 36
+  },
+  {
    "key": "make images and edit photos with gemini",
    "tool": "Gemini",
    "topic": "Make images and edit photos with Gemini",
@@ -539,7 +554,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "key": "auto post content from one idea to 5 platforms",
@@ -554,7 +569,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "key": "replit agent idea to live app",
@@ -569,7 +584,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "key": "lovable build a landing page by chatting",
@@ -584,7 +599,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "key": "bolt new to prototype a saas idea",
@@ -599,7 +614,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "key": "magic design for presentations",
@@ -614,7 +629,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "key": "repurpose one long video into 10 shorts",
@@ -629,7 +644,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "key": "ai in sheets clean data fast",
@@ -644,7 +659,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "key": "build a faceless channel workflow with ai",
@@ -659,7 +674,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "key": "ai agents vs automations what to use",
@@ -674,7 +689,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "key": "ai chatbot for your website in 20 minutes",
@@ -689,7 +704,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "key": "remove backgrounds and edit photos free with ai",
@@ -704,7 +719,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "key": "ai tools that replaced my paid subscriptions",
@@ -716,21 +731,6 @@
    "ctr": 9,
    "trend_bonus": 0,
    "score": 83.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 48
-  },
-  {
-   "key": "learn any language with ai conversations",
-   "tool": "Study",
-   "topic": "Learn any language with AI conversations",
-   "pain_hook": "Not speaking after months",
-   "demand": 8,
-   "visual": 7,
-   "ctr": 8,
-   "trend_bonus": 5,
-   "score": 82.0,
    "verified": false,
    "status": "idea",
    "job": null,
