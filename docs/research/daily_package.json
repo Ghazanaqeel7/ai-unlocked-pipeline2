@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "dossier": {
-    "tool": "Cursor",
-    "topic": "Build an app with Cursor in one hour",
-    "pain_hook": "Coding projects never finished",
+    "tool": "Excel",
+    "topic": "AI formulas that replace hours of Excel",
+    "pain_hook": "Formulas that break everything",
     "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Tue 1 Dec",
-      "date": "2026-12-01",
+      "day": "Thu 3 Dec",
+      "date": "2026-12-03",
       "status": "planned",
-      "package": "d5",
-      "backlog_key": "build an app with cursor in one hour",
-      "why": "Backlog #6 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build an app with Cursor in one hour",
+      "package": "d7",
+      "backlog_key": "ai formulas that replace hours of excel",
+      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "AI formulas that replace hours of Excel",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Build an app with Cursor in one hour",
-      "angle": "Full walkthrough: from the pain ('Coding projects never finished') to a working result",
-      "title": "Build an app with Cursor in one hour"
+      "topic": "AI formulas that replace hours of Excel",
+      "angle": "Full walkthrough: from the pain ('Formulas that break everything') to a working result",
+      "title": "AI formulas that replace hours of Excel"
     },
     {
-      "day": "Tue 1 Dec",
-      "date": "2026-12-01",
+      "day": "Thu 3 Dec",
+      "date": "2026-12-03",
       "status": "planned",
-      "package": "d5",
-      "backlog_key": "build an app with cursor in one hour",
-      "why": "Backlog #6 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build an app with Cursor in one hour",
+      "package": "d7",
+      "backlog_key": "ai formulas that replace hours of excel",
+      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "AI formulas that replace hours of Excel",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Build an app with Cursor in one hour",
-      "angle": "Pain-point hook: Coding projects never finished",
-      "title": "Coding projects never finished",
-      "related_video_title": "Build an app with Cursor in one hour"
+      "topic": "AI formulas that replace hours of Excel",
+      "angle": "Pain-point hook: Formulas that break everything",
+      "title": "Formulas that break everything",
+      "related_video_title": "AI formulas that replace hours of Excel"
     },
     {
-      "day": "Tue 1 Dec",
-      "date": "2026-12-01",
+      "day": "Thu 3 Dec",
+      "date": "2026-12-03",
       "status": "planned",
-      "package": "d5",
-      "backlog_key": "build an app with cursor in one hour",
-      "why": "Backlog #6 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build an app with Cursor in one hour",
+      "package": "d7",
+      "backlog_key": "ai formulas that replace hours of excel",
+      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
+      "long_title": "AI formulas that replace hours of Excel",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Cursor 7-day workflow: day 5/7 of the series",
-      "angle": "One repeatable Cursor workflow step, day 5 of 7",
-      "title": "Cursor workflow, day 5/7",
-      "related_video_title": "Build an app with Cursor in one hour"
+      "topic": "Excel 7-day workflow: day 7/7 of the series",
+      "angle": "One repeatable Excel workflow step, day 7 of 7",
+      "title": "Excel workflow, day 7/7",
+      "related_video_title": "AI formulas that replace hours of Excel"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."

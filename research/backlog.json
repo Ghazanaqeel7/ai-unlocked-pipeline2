@@ -92,6 +92,21 @@
    "rank": 6
   },
   {
+   "key": "ai study plan from your syllabus",
+   "tool": "Study",
+   "topic": "AI study plan from your syllabus",
+   "pain_hook": "Exams and no plan",
+   "demand": 9,
+   "visual": 7,
+   "ctr": 9,
+   "trend_bonus": 8,
+   "score": 92.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 7
+  },
+  {
    "key": "claude artifacts build tools by chatting",
    "tool": "Claude",
    "topic": "Claude artifacts: build tools by chatting",
@@ -100,21 +115,6 @@
    "visual": 9,
    "ctr": 8,
    "trend_bonus": 8,
-   "score": 91.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 7
-  },
-  {
-   "key": "ai study plan from your syllabus",
-   "tool": "Study",
-   "topic": "AI study plan from your syllabus",
-   "pain_hook": "Exams and no plan",
-   "demand": 9,
-   "visual": 7,
-   "ctr": 9,
-   "trend_bonus": 7,
    "score": 91.0,
    "verified": false,
    "status": "idea",
@@ -482,6 +482,21 @@
    "rank": 32
   },
   {
+   "key": "learn any language with ai conversations",
+   "tool": "Study",
+   "topic": "Learn any language with AI conversations",
+   "pain_hook": "Not speaking after months",
+   "demand": 8,
+   "visual": 7,
+   "ctr": 8,
+   "trend_bonus": 8,
+   "score": 85.0,
+   "verified": false,
+   "status": "idea",
+   "job": null,
+   "rank": 33
+  },
+  {
    "key": "study for an exam from your own notes with notebooklm",
    "tool": "NotebookLM",
    "topic": "Study for an exam from your own notes with NotebookLM",
@@ -494,7 +509,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "key": "claude connectors calendar docs email",
@@ -509,7 +524,7 @@
    "verified": false,
    "status": "idea",
    "job": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "key": "tailor a resume to each job with ai",
@@ -520,21 +535,6 @@
    "visual": 7,
    "ctr": 9,
    "trend_bonus": 0,
-   "score": 84.0,
-   "verified": false,
-   "status": "idea",
-   "job": null,
-   "rank": 35
-  },
-  {
-   "key": "learn any language with ai conversations",
-   "tool": "Study",
-   "topic": "Learn any language with AI conversations",
-   "pain_hook": "Not speaking after months",
-   "demand": 8,
-   "visual": 7,
-   "ctr": 8,
-   "trend_bonus": 7,
    "score": 84.0,
    "verified": false,
    "status": "idea",
