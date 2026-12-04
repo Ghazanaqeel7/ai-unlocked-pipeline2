@@ -1,21 +1,52 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "dossier": {
-    "tool": "Excel",
-    "topic": "AI formulas that replace hours of Excel",
-    "pain_hook": "Formulas that break everything",
-    "evidence": [],
+    "tool": "ChatGPT",
+    "topic": "Build a simple app without coding using ChatGPT",
+    "pain_hook": "You have an idea but cannot code",
+    "evidence": [
+      {
+        "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
+        "views": 34086748,
+        "channel": "TechAkshay 2.0"
+      },
+      {
+        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
+        "views": 2420290,
+        "channel": "Sruthified"
+      },
+      {
+        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
+        "views": 1747593,
+        "channel": "Rise Mind Tube"
+      },
+      {
+        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
+        "views": 291665,
+        "channel": "Vijay Tiwari"
+      },
+      {
+        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
+        "views": 1370123,
+        "channel": "Rise Mind Tube"
+      },
+      {
+        "title": "They put ChatGPT in a calculator..",
+        "views": 15608144,
+        "channel": "CarterPCs"
+      }
+    ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Thu 3 Dec",
-      "date": "2026-12-03",
+      "day": "Fri 4 Dec",
+      "date": "2026-12-04",
       "status": "planned",
-      "package": "d7",
-      "backlog_key": "ai formulas that replace hours of excel",
-      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "AI formulas that replace hours of Excel",
+      "package": "d1",
+      "backlog_key": "build a simple app without coding using chatgpt",
+      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Build a simple app without coding using ChatGPT",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "AI formulas that replace hours of Excel",
-      "angle": "Full walkthrough: from the pain ('Formulas that break everything') to a working result",
-      "title": "AI formulas that replace hours of Excel"
+      "topic": "Build a simple app without coding using ChatGPT",
+      "angle": "Full walkthrough: from the pain ('You have an idea but cannot code') to a working result",
+      "title": "Build a simple app without coding using ChatGPT"
     },
     {
-      "day": "Thu 3 Dec",
-      "date": "2026-12-03",
+      "day": "Fri 4 Dec",
+      "date": "2026-12-04",
       "status": "planned",
-      "package": "d7",
-      "backlog_key": "ai formulas that replace hours of excel",
-      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "AI formulas that replace hours of Excel",
+      "package": "d1",
+      "backlog_key": "build a simple app without coding using chatgpt",
+      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Build a simple app without coding using ChatGPT",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "AI formulas that replace hours of Excel",
-      "angle": "Pain-point hook: Formulas that break everything",
-      "title": "Formulas that break everything",
-      "related_video_title": "AI formulas that replace hours of Excel"
+      "topic": "Build a simple app without coding using ChatGPT",
+      "angle": "Pain-point hook: You have an idea but cannot code",
+      "title": "You have an idea but cannot code",
+      "related_video_title": "Build a simple app without coding using ChatGPT"
     },
     {
-      "day": "Thu 3 Dec",
-      "date": "2026-12-03",
+      "day": "Fri 4 Dec",
+      "date": "2026-12-04",
       "status": "planned",
-      "package": "d7",
-      "backlog_key": "ai formulas that replace hours of excel",
-      "why": "Backlog #8 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "AI formulas that replace hours of Excel",
+      "package": "d1",
+      "backlog_key": "build a simple app without coding using chatgpt",
+      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Build a simple app without coding using ChatGPT",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Excel 7-day workflow: day 7/7 of the series",
-      "angle": "One repeatable Excel workflow step, day 7 of 7",
-      "title": "Excel workflow, day 7/7",
-      "related_video_title": "AI formulas that replace hours of Excel"
+      "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
+      "title": "ChatGPT workflow, day 1/7",
+      "related_video_title": "Build a simple app without coding using ChatGPT"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
