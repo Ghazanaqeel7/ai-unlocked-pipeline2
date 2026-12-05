@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "dossier": {
     "tool": "ChatGPT",
-    "topic": "Build a simple app without coding using ChatGPT",
-    "pain_hook": "You have an idea but cannot code",
+    "topic": "Custom GPT that answers like your best employee",
+    "pain_hook": "Answering the same questions daily",
     "evidence": [
       {
         "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
-        "views": 34086748,
+        "views": 34482867,
         "channel": "TechAkshay 2.0"
       },
       {
         "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2420290,
+        "views": 2443904,
         "channel": "Sruthified"
       },
       {
         "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 1747593,
+        "views": 1808670,
         "channel": "Rise Mind Tube"
       },
       {
         "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 291665,
+        "views": 304455,
         "channel": "Vijay Tiwari"
       },
       {
         "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
-        "views": 1370123,
+        "views": 1375494,
         "channel": "Rise Mind Tube"
       },
       {
         "title": "They put ChatGPT in a calculator..",
-        "views": 15608144,
+        "views": 15656620,
         "channel": "CarterPCs"
       }
     ],
@@ -40,13 +40,13 @@
   },
   "items": [
     {
-      "day": "Fri 4 Dec",
-      "date": "2026-12-04",
+      "day": "Sat 5 Dec",
+      "date": "2026-12-05",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build a simple app without coding using chatgpt",
-      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Build a simple app without coding using ChatGPT",
+      "backlog_key": "custom gpt that answers like your best employee",
+      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
+      "long_title": "Custom GPT that answers like your best employee",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Build a simple app without coding using ChatGPT",
-      "angle": "Full walkthrough: from the pain ('You have an idea but cannot code') to a working result",
-      "title": "Build a simple app without coding using ChatGPT"
+      "topic": "Custom GPT that answers like your best employee",
+      "angle": "Full walkthrough: from the pain ('Answering the same questions daily') to a working result",
+      "title": "Custom GPT that answers like your best employee"
     },
     {
-      "day": "Fri 4 Dec",
-      "date": "2026-12-04",
+      "day": "Sat 5 Dec",
+      "date": "2026-12-05",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build a simple app without coding using chatgpt",
-      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Build a simple app without coding using ChatGPT",
+      "backlog_key": "custom gpt that answers like your best employee",
+      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
+      "long_title": "Custom GPT that answers like your best employee",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Build a simple app without coding using ChatGPT",
-      "angle": "Pain-point hook: You have an idea but cannot code",
-      "title": "You have an idea but cannot code",
-      "related_video_title": "Build a simple app without coding using ChatGPT"
+      "topic": "Custom GPT that answers like your best employee",
+      "angle": "Pain-point hook: Answering the same questions daily",
+      "title": "Answering the same questions daily",
+      "related_video_title": "Custom GPT that answers like your best employee"
     },
     {
-      "day": "Fri 4 Dec",
-      "date": "2026-12-04",
+      "day": "Sat 5 Dec",
+      "date": "2026-12-05",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build a simple app without coding using chatgpt",
-      "why": "Backlog #3 score 95.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Build a simple app without coding using ChatGPT",
+      "backlog_key": "custom gpt that answers like your best employee",
+      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
+      "long_title": "Custom GPT that answers like your best employee",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -109,7 +109,7 @@
       "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
       "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Build a simple app without coding using ChatGPT"
+      "related_video_title": "Custom GPT that answers like your best employee"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
