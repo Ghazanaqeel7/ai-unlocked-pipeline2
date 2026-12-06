@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "dossier": {
-    "tool": "ChatGPT",
-    "topic": "Custom GPT that answers like your best employee",
-    "pain_hook": "Answering the same questions daily",
+    "tool": "Study",
+    "topic": "AI study plan from your syllabus",
+    "pain_hook": "Exams and no plan",
     "evidence": [
       {
-        "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
-        "views": 34482867,
-        "channel": "TechAkshay 2.0"
-      },
-      {
-        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2443904,
-        "channel": "Sruthified"
-      },
-      {
         "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 1808670,
+        "views": 1883810,
         "channel": "Rise Mind Tube"
-      },
-      {
-        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 304455,
-        "channel": "Vijay Tiwari"
       },
       {
         "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
-        "views": 1375494,
+        "views": 1381929,
         "channel": "Rise Mind Tube"
       },
       {
-        "title": "They put ChatGPT in a calculator..",
-        "views": 15656620,
-        "channel": "CarterPCs"
+        "title": "3 Secret ChatGPT Codes for Students 🤫 #studytips #chatgpt",
+        "views": 966075,
+        "channel": "Rise Mind Tube"
+      },
+      {
+        "title": "3 ChatGPT Codes to Study Smarter 🎯 #chatgpt #viralshorts",
+        "views": 779695,
+        "channel": "Rise Mind Tube"
+      },
+      {
+        "title": "ChatGPT Secret Codes Every Student Must Know🧠 #studytips #chatgpt",
+        "views": 977136,
+        "channel": "Career with Pooja "
+      },
+      {
+        "title": "3 ChatGPT Secret Codes for Students 🤫 #studytips",
+        "views": 263238,
+        "channel": "Rise Mind Tube"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sat 5 Dec",
-      "date": "2026-12-05",
+      "day": "Sun 6 Dec",
+      "date": "2026-12-06",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "custom gpt that answers like your best employee",
-      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
-      "long_title": "Custom GPT that answers like your best employee",
+      "backlog_key": "ai study plan from your syllabus",
+      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "AI study plan from your syllabus",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Custom GPT that answers like your best employee",
-      "angle": "Full walkthrough: from the pain ('Answering the same questions daily') to a working result",
-      "title": "Custom GPT that answers like your best employee"
+      "topic": "AI study plan from your syllabus",
+      "angle": "Full walkthrough: from the pain ('Exams and no plan') to a working result",
+      "title": "AI study plan from your syllabus"
     },
     {
-      "day": "Sat 5 Dec",
-      "date": "2026-12-05",
+      "day": "Sun 6 Dec",
+      "date": "2026-12-06",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "custom gpt that answers like your best employee",
-      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
-      "long_title": "Custom GPT that answers like your best employee",
+      "backlog_key": "ai study plan from your syllabus",
+      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "AI study plan from your syllabus",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Custom GPT that answers like your best employee",
-      "angle": "Pain-point hook: Answering the same questions daily",
-      "title": "Answering the same questions daily",
-      "related_video_title": "Custom GPT that answers like your best employee"
+      "topic": "AI study plan from your syllabus",
+      "angle": "Pain-point hook: Exams and no plan",
+      "title": "Exams and no plan",
+      "related_video_title": "AI study plan from your syllabus"
     },
     {
-      "day": "Sat 5 Dec",
-      "date": "2026-12-05",
+      "day": "Sun 6 Dec",
+      "date": "2026-12-06",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "custom gpt that answers like your best employee",
-      "why": "Backlog #6 score 92.0 (demand 9, visual 8, pain-CTR 8)",
-      "long_title": "Custom GPT that answers like your best employee",
+      "backlog_key": "ai study plan from your syllabus",
+      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "AI study plan from your syllabus",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
-      "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Custom GPT that answers like your best employee"
+      "topic": "Study 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Study workflow step, day 1 of 7",
+      "title": "Study workflow, day 1/7",
+      "related_video_title": "AI study plan from your syllabus"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
