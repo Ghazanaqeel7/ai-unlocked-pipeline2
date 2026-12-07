@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-23T08:39:19Z",
-          "msg": "🔎 Research update tayyar (dashboard → Research)"
-        },
-        {
           "t": "2026-11-23T08:39:21Z",
           "msg": "🔥 Top Short: \"I Tested 6 ChatGPT Photo Editing Prompts — The Results Are 🔥\" — 3.0M views, 27.8x apne channel se zyada"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-07T09:31:30Z",
           "msg": "🎬 Top lambi video: \"Full Walkthrough: Workflow for AI Coding — Matt Pocock\" — 2.2M views, 72.9x"
+        },
+        {
+          "t": "2026-12-07T09:31:32Z",
+          "msg": "🏷 Garam words: chatgpt, codes, trick, studytips, students, photo, editing, insane"
         }
       ],
-      "progress_count": 15
+      "progress_count": 16
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
