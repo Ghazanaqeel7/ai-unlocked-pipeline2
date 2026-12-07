@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "dossier": {
-    "tool": "Study",
-    "topic": "AI study plan from your syllabus",
-    "pain_hook": "Exams and no plan",
+    "tool": "Claude",
+    "topic": "Claude artifacts: build tools by chatting",
+    "pain_hook": "Needing a tool that does not exist",
     "evidence": [
       {
-        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 1883810,
-        "channel": "Rise Mind Tube"
+        "title": "I let Claude AI run my YouTube channel for a day 🤖 #Experiment #ClaudeAI #YouTubeAutomation",
+        "views": 190019,
+        "channel": "Harshit singh"
       },
       {
-        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
-        "views": 1381929,
-        "channel": "Rise Mind Tube"
+        "title": "Claude has completely changed how I edit videos",
+        "views": 448937,
+        "channel": "Nate Herk | AI Automation"
       },
       {
-        "title": "3 Secret ChatGPT Codes for Students 🤫 #studytips #chatgpt",
-        "views": 966075,
-        "channel": "Rise Mind Tube"
+        "title": "FULL Claude Tutorial For Beginners in 2026! (FULL COURSE)",
+        "views": 1286339,
+        "channel": "Productive Dude"
       },
       {
-        "title": "3 ChatGPT Codes to Study Smarter 🎯 #chatgpt #viralshorts",
-        "views": 779695,
-        "channel": "Rise Mind Tube"
+        "title": "The Ultimate Beginner’s Guide to Claude AI",
+        "views": 3724186,
+        "channel": "Metics Media"
       },
       {
-        "title": "ChatGPT Secret Codes Every Student Must Know🧠 #studytips #chatgpt",
-        "views": 977136,
-        "channel": "Career with Pooja "
+        "title": "FULL Claude Course for Beginners in 2026! (Become a PRO!)",
+        "views": 1380550,
+        "channel": "AI Master"
       },
       {
-        "title": "3 ChatGPT Secret Codes for Students 🤫 #studytips",
-        "views": 263238,
-        "channel": "Rise Mind Tube"
+        "title": "FULL Claude Tutorial for Beginners in 2026! (Become a PRO!)",
+        "views": 1606586,
+        "channel": "AI Foundations"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sun 6 Dec",
-      "date": "2026-12-06",
+      "day": "Mon 7 Dec",
+      "date": "2026-12-07",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai study plan from your syllabus",
-      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "AI study plan from your syllabus",
+      "backlog_key": "claude artifacts build tools by chatting",
+      "why": "Backlog #8 score 91.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Claude artifacts: build tools by chatting",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "AI study plan from your syllabus",
-      "angle": "Full walkthrough: from the pain ('Exams and no plan') to a working result",
-      "title": "AI study plan from your syllabus"
+      "topic": "Claude artifacts: build tools by chatting",
+      "angle": "Full walkthrough: from the pain ('Needing a tool that does not exist') to a working result",
+      "title": "Claude artifacts: build tools by chatting"
     },
     {
-      "day": "Sun 6 Dec",
-      "date": "2026-12-06",
+      "day": "Mon 7 Dec",
+      "date": "2026-12-07",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai study plan from your syllabus",
-      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "AI study plan from your syllabus",
+      "backlog_key": "claude artifacts build tools by chatting",
+      "why": "Backlog #8 score 91.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Claude artifacts: build tools by chatting",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "AI study plan from your syllabus",
-      "angle": "Pain-point hook: Exams and no plan",
-      "title": "Exams and no plan",
-      "related_video_title": "AI study plan from your syllabus"
+      "topic": "Claude artifacts: build tools by chatting",
+      "angle": "Pain-point hook: Needing a tool that does not exist",
+      "title": "Needing a tool that does not exist",
+      "related_video_title": "Claude artifacts: build tools by chatting"
     },
     {
-      "day": "Sun 6 Dec",
-      "date": "2026-12-06",
+      "day": "Mon 7 Dec",
+      "date": "2026-12-07",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai study plan from your syllabus",
-      "why": "Backlog #7 score 92.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "AI study plan from your syllabus",
+      "backlog_key": "claude artifacts build tools by chatting",
+      "why": "Backlog #8 score 91.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Claude artifacts: build tools by chatting",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Study 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Study workflow step, day 1 of 7",
-      "title": "Study workflow, day 1/7",
-      "related_video_title": "AI study plan from your syllabus"
+      "topic": "Claude 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Claude workflow step, day 1 of 7",
+      "title": "Claude workflow, day 1/7",
+      "related_video_title": "Claude artifacts: build tools by chatting"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
