@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-23T08:39:22Z",
-          "msg": "🎬 Top lambi video: \"Full Walkthrough: Workflow for AI Coding — Matt Pocock\" — 2.2M views, 76.2x"
-        },
-        {
           "t": "2026-11-23T08:39:23Z",
           "msg": "🏷 Garam words: chatgpt, codes, photo, prompts, editing, hacks, studytips, know"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-07T09:31:34Z",
           "msg": "👀 NetworkChuck: \"local AI's biggest problem... they solved it?\" 5.0x chali"
+        },
+        {
+          "t": "2026-12-07T09:31:35Z",
+          "msg": "📈 Barh rahe topics (7 din): samsung (+4)"
         }
       ],
-      "progress_count": 17
+      "progress_count": 18
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
