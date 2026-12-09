@@ -1,21 +1,52 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "dossier": {
-    "tool": "Productivity",
-    "topic": "Build your own AI agent without code",
-    "pain_hook": "Hearing about agents but not sure",
-    "evidence": [],
+    "tool": "ChatGPT",
+    "topic": "Use memory and custom instructions properly",
+    "pain_hook": "It forgets everything you told it",
+    "evidence": [
+      {
+        "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
+        "views": 35497365,
+        "channel": "TechAkshay 2.0"
+      },
+      {
+        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
+        "views": 2570557,
+        "channel": "Sruthified"
+      },
+      {
+        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
+        "views": 2105751,
+        "channel": "Rise Mind Tube"
+      },
+      {
+        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
+        "views": 348715,
+        "channel": "Vijay Tiwari"
+      },
+      {
+        "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
+        "views": 563627,
+        "channel": "Aman Makes Things"
+      },
+      {
+        "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
+        "views": 421476,
+        "channel": "Vikas Thakur"
+      }
+    ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Tue 8 Dec",
-      "date": "2026-12-08",
+      "day": "Wed 9 Dec",
+      "date": "2026-12-09",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build your own ai agent without code",
-      "why": "Backlog #13 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build your own AI agent without code",
+      "backlog_key": "use memory and custom instructions properly",
+      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
+      "long_title": "Use memory and custom instructions properly",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Build your own AI agent without code",
-      "angle": "Full walkthrough: from the pain ('Hearing about agents but not sure') to a working result",
-      "title": "Build your own AI agent without code"
+      "topic": "Use memory and custom instructions properly",
+      "angle": "Full walkthrough: from the pain ('It forgets everything you told it') to a working result",
+      "title": "Use memory and custom instructions properly"
     },
     {
-      "day": "Tue 8 Dec",
-      "date": "2026-12-08",
+      "day": "Wed 9 Dec",
+      "date": "2026-12-09",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build your own ai agent without code",
-      "why": "Backlog #13 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build your own AI agent without code",
+      "backlog_key": "use memory and custom instructions properly",
+      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
+      "long_title": "Use memory and custom instructions properly",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Build your own AI agent without code",
-      "angle": "Pain-point hook: Hearing about agents but not sure",
-      "title": "Hearing about agents but not sure",
-      "related_video_title": "Build your own AI agent without code"
+      "topic": "Use memory and custom instructions properly",
+      "angle": "Pain-point hook: It forgets everything you told it",
+      "title": "It forgets everything you told it",
+      "related_video_title": "Use memory and custom instructions properly"
     },
     {
-      "day": "Tue 8 Dec",
-      "date": "2026-12-08",
+      "day": "Wed 9 Dec",
+      "date": "2026-12-09",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "build your own ai agent without code",
-      "why": "Backlog #13 score 90.0 (demand 9, visual 9, pain-CTR 9)",
-      "long_title": "Build your own AI agent without code",
+      "backlog_key": "use memory and custom instructions properly",
+      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
+      "long_title": "Use memory and custom instructions properly",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Productivity 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Productivity workflow step, day 1 of 7",
-      "title": "Productivity workflow, day 1/7",
-      "related_video_title": "Build your own AI agent without code"
+      "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
+      "title": "ChatGPT workflow, day 1/7",
+      "related_video_title": "Use memory and custom instructions properly"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
