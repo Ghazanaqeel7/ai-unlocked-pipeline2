@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "dossier": {
     "tool": "ChatGPT",
-    "topic": "Use memory and custom instructions properly",
-    "pain_hook": "It forgets everything you told it",
+    "topic": "Turn a messy brain dump into a clean plan",
+    "pain_hook": "Overwhelmed with too many tasks",
     "evidence": [
       {
         "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
-        "views": 35497365,
+        "views": 35572064,
         "channel": "TechAkshay 2.0"
       },
       {
         "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2570557,
+        "views": 2597289,
         "channel": "Sruthified"
       },
       {
         "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 2105751,
+        "views": 2167197,
         "channel": "Rise Mind Tube"
       },
       {
         "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 348715,
+        "views": 357930,
         "channel": "Vijay Tiwari"
       },
       {
         "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
-        "views": 563627,
+        "views": 589149,
         "channel": "Aman Makes Things"
       },
       {
         "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
-        "views": 421476,
+        "views": 431995,
         "channel": "Vikas Thakur"
       }
     ],
@@ -40,13 +40,13 @@
   },
   "items": [
     {
-      "day": "Wed 9 Dec",
-      "date": "2026-12-09",
+      "day": "Thu 10 Dec",
+      "date": "2026-12-10",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "use memory and custom instructions properly",
-      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
-      "long_title": "Use memory and custom instructions properly",
+      "backlog_key": "turn a messy brain dump into a clean plan",
+      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
+      "long_title": "Turn a messy brain dump into a clean plan",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Use memory and custom instructions properly",
-      "angle": "Full walkthrough: from the pain ('It forgets everything you told it') to a working result",
-      "title": "Use memory and custom instructions properly"
+      "topic": "Turn a messy brain dump into a clean plan",
+      "angle": "Full walkthrough: from the pain ('Overwhelmed with too many tasks') to a working result",
+      "title": "Turn a messy brain dump into a clean plan"
     },
     {
-      "day": "Wed 9 Dec",
-      "date": "2026-12-09",
+      "day": "Thu 10 Dec",
+      "date": "2026-12-10",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "use memory and custom instructions properly",
-      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
-      "long_title": "Use memory and custom instructions properly",
+      "backlog_key": "turn a messy brain dump into a clean plan",
+      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
+      "long_title": "Turn a messy brain dump into a clean plan",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Use memory and custom instructions properly",
-      "angle": "Pain-point hook: It forgets everything you told it",
-      "title": "It forgets everything you told it",
-      "related_video_title": "Use memory and custom instructions properly"
+      "topic": "Turn a messy brain dump into a clean plan",
+      "angle": "Pain-point hook: Overwhelmed with too many tasks",
+      "title": "Overwhelmed with too many tasks",
+      "related_video_title": "Turn a messy brain dump into a clean plan"
     },
     {
-      "day": "Wed 9 Dec",
-      "date": "2026-12-09",
+      "day": "Thu 10 Dec",
+      "date": "2026-12-10",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "use memory and custom instructions properly",
-      "why": "Backlog #14 score 89.0 (demand 9, visual 7, pain-CTR 8)",
-      "long_title": "Use memory and custom instructions properly",
+      "backlog_key": "turn a messy brain dump into a clean plan",
+      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
+      "long_title": "Turn a messy brain dump into a clean plan",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -109,7 +109,7 @@
       "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
       "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Use memory and custom instructions properly"
+      "related_video_title": "Turn a messy brain dump into a clean plan"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
