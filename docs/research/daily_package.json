@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "dossier": {
     "tool": "ChatGPT",
-    "topic": "Turn a messy brain dump into a clean plan",
-    "pain_hook": "Overwhelmed with too many tasks",
+    "topic": "Use ChatGPT to negotiate a bill or salary",
+    "pain_hook": "Overpaying and afraid to ask",
     "evidence": [
       {
-        "title": "I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt",
-        "views": 35572064,
-        "channel": "TechAkshay 2.0"
-      },
-      {
         "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2597289,
+        "views": 2627223,
         "channel": "Sruthified"
       },
       {
         "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 2167197,
+        "views": 2230145,
         "channel": "Rise Mind Tube"
       },
       {
         "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 357930,
+        "views": 366549,
         "channel": "Vijay Tiwari"
       },
       {
         "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
-        "views": 589149,
+        "views": 611932,
         "channel": "Aman Makes Things"
       },
       {
         "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
-        "views": 431995,
+        "views": 441997,
         "channel": "Vikas Thakur"
+      },
+      {
+        "title": "They put ChatGPT in a calculator..",
+        "views": 16108043,
+        "channel": "CarterPCs"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Thu 10 Dec",
-      "date": "2026-12-10",
+      "day": "Fri 11 Dec",
+      "date": "2026-12-11",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "turn a messy brain dump into a clean plan",
-      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Turn a messy brain dump into a clean plan",
+      "backlog_key": "use chatgpt to negotiate a bill or salary",
+      "why": "Backlog #16 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Use ChatGPT to negotiate a bill or salary",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Turn a messy brain dump into a clean plan",
-      "angle": "Full walkthrough: from the pain ('Overwhelmed with too many tasks') to a working result",
-      "title": "Turn a messy brain dump into a clean plan"
+      "topic": "Use ChatGPT to negotiate a bill or salary",
+      "angle": "Full walkthrough: from the pain ('Overpaying and afraid to ask') to a working result",
+      "title": "Use ChatGPT to negotiate a bill or salary"
     },
     {
-      "day": "Thu 10 Dec",
-      "date": "2026-12-10",
+      "day": "Fri 11 Dec",
+      "date": "2026-12-11",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "turn a messy brain dump into a clean plan",
-      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Turn a messy brain dump into a clean plan",
+      "backlog_key": "use chatgpt to negotiate a bill or salary",
+      "why": "Backlog #16 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Use ChatGPT to negotiate a bill or salary",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Turn a messy brain dump into a clean plan",
-      "angle": "Pain-point hook: Overwhelmed with too many tasks",
-      "title": "Overwhelmed with too many tasks",
-      "related_video_title": "Turn a messy brain dump into a clean plan"
+      "topic": "Use ChatGPT to negotiate a bill or salary",
+      "angle": "Pain-point hook: Overpaying and afraid to ask",
+      "title": "Overpaying and afraid to ask",
+      "related_video_title": "Use ChatGPT to negotiate a bill or salary"
     },
     {
-      "day": "Thu 10 Dec",
-      "date": "2026-12-10",
+      "day": "Fri 11 Dec",
+      "date": "2026-12-11",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "turn a messy brain dump into a clean plan",
-      "why": "Backlog #15 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Turn a messy brain dump into a clean plan",
+      "backlog_key": "use chatgpt to negotiate a bill or salary",
+      "why": "Backlog #16 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Use ChatGPT to negotiate a bill or salary",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -109,7 +109,7 @@
       "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
       "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Turn a messy brain dump into a clean plan"
+      "related_video_title": "Use ChatGPT to negotiate a bill or salary"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
