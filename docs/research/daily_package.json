@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dossier": {
     "tool": "Claude",
-    "topic": "Claude Projects for long documents",
-    "pain_hook": "Long documents break your workflow",
+    "topic": "Write like you with Claude styles",
+    "pain_hook": "AI writing sounds robotic",
     "evidence": [
       {
         "title": "How to Edit like a Pro with Claude | Claude Video Editing | AI by Moiz",
-        "views": 456808,
+        "views": 467339,
         "channel": "AI by Moiz"
       },
       {
         "title": "Claude has completely changed how I edit videos",
-        "views": 469951,
+        "views": 473636,
         "channel": "Nate Herk | AI Automation"
       },
       {
         "title": "Top 5 AI plugins you need to install in Claude right now",
-        "views": 257975,
+        "views": 264005,
         "channel": "Nick Automates"
       },
       {
         "title": "FULL Claude Tutorial For Beginners in 2026! (FULL COURSE)",
-        "views": 1301380,
+        "views": 1303600,
         "channel": "Productive Dude"
       },
       {
         "title": "The Ultimate Beginner’s Guide to Claude AI",
-        "views": 3916660,
+        "views": 3950010,
         "channel": "Metics Media"
       },
       {
         "title": "FULL Claude Course for Beginners in 2026! (Become a PRO!)",
-        "views": 1424054,
+        "views": 1431523,
         "channel": "AI Master"
       }
     ],
@@ -40,13 +40,13 @@
   },
   "items": [
     {
-      "day": "Sat 12 Dec",
-      "date": "2026-12-12",
+      "day": "Sun 13 Dec",
+      "date": "2026-12-13",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude projects for long documents",
-      "why": "Backlog #17 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Claude Projects for long documents",
+      "backlog_key": "write like you with claude styles",
+      "why": "Backlog #18 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Write like you with Claude styles",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Claude Projects for long documents",
-      "angle": "Full walkthrough: from the pain ('Long documents break your workflow') to a working result",
-      "title": "Claude Projects for long documents"
+      "topic": "Write like you with Claude styles",
+      "angle": "Full walkthrough: from the pain ('AI writing sounds robotic') to a working result",
+      "title": "Write like you with Claude styles"
     },
     {
-      "day": "Sat 12 Dec",
-      "date": "2026-12-12",
+      "day": "Sun 13 Dec",
+      "date": "2026-12-13",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude projects for long documents",
-      "why": "Backlog #17 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Claude Projects for long documents",
+      "backlog_key": "write like you with claude styles",
+      "why": "Backlog #18 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Write like you with Claude styles",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude Projects for long documents",
-      "angle": "Pain-point hook: Long documents break your workflow",
-      "title": "Long documents break your workflow",
-      "related_video_title": "Claude Projects for long documents"
+      "topic": "Write like you with Claude styles",
+      "angle": "Pain-point hook: AI writing sounds robotic",
+      "title": "AI writing sounds robotic",
+      "related_video_title": "Write like you with Claude styles"
     },
     {
-      "day": "Sat 12 Dec",
-      "date": "2026-12-12",
+      "day": "Sun 13 Dec",
+      "date": "2026-12-13",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude projects for long documents",
-      "why": "Backlog #17 score 88.0 (demand 8, visual 8, pain-CTR 8)",
-      "long_title": "Claude Projects for long documents",
+      "backlog_key": "write like you with claude styles",
+      "why": "Backlog #18 score 88.0 (demand 8, visual 7, pain-CTR 9)",
+      "long_title": "Write like you with Claude styles",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -109,7 +109,7 @@
       "topic": "Claude 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable Claude workflow step, day 1 of 7",
       "title": "Claude workflow, day 1/7",
-      "related_video_title": "Claude Projects for long documents"
+      "related_video_title": "Write like you with Claude styles"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
