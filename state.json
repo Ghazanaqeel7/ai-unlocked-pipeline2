@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-23T08:39:23Z",
-          "msg": "🏷 Garam words: chatgpt, codes, photo, prompts, editing, hacks, studytips, know"
-        },
-        {
           "t": "2026-11-23T08:39:25Z",
           "msg": "👀 NetworkChuck: \"You need to switch to Linux RIGHT NOW!!\" 6.2x chali"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-07T09:31:35Z",
           "msg": "📈 Barh rahe topics (7 din): samsung (+4)"
+        },
+        {
+          "t": "2026-12-14T15:20:04Z",
+          "msg": "🔎 Research update tayyar (dashboard → Research)"
         }
       ],
-      "progress_count": 18
+      "progress_count": 19
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
