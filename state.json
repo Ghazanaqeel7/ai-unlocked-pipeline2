@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-11-23T08:39:25Z",
-          "msg": "👀 NetworkChuck: \"You need to switch to Linux RIGHT NOW!!\" 6.2x chali"
-        },
-        {
           "t": "2026-11-23T08:39:26Z",
           "msg": "📈 AI Graphic TV: 0 subs (+0 pichle scan se)"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-14T15:20:04Z",
           "msg": "🔎 Research update tayyar (dashboard → Research)"
+        },
+        {
+          "t": "2026-12-14T15:20:06Z",
+          "msg": "🔥 Top Short: \"ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech\" — 2.7M views, 39.5x apne channel se zyada"
         }
       ],
-      "progress_count": 19
+      "progress_count": 20
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
