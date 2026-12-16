@@ -1,41 +1,10 @@
 {
   "date": "2026-12-16",
   "dossier": {
-    "tool": "Claude",
-    "topic": "Review a contract with Claude before you sign",
-    "pain_hook": "Signing things you did not understand",
-    "evidence": [
-      {
-        "title": "How to Edit Videos with Claude AI in 7 Easy Steps 🤯",
-        "views": 241157,
-        "channel": "CharlixAI"
-      },
-      {
-        "title": "Claude Code + Blender = Insane 3D Renders",
-        "views": 584165,
-        "channel": "Nate Herk | AI Automation"
-      },
-      {
-        "title": "Top 5 AI plugins you need to install in Claude right now",
-        "views": 278438,
-        "channel": "Nick Automates"
-      },
-      {
-        "title": "The 5 Best Free Claude Design Plugins for 10x Better AI Designs in Claude Code",
-        "views": 120779,
-        "channel": "Nick Automates"
-      },
-      {
-        "title": "FULL Claude Tutorial For Beginners in 2026! (FULL COURSE)",
-        "views": 1309318,
-        "channel": "Productive Dude"
-      },
-      {
-        "title": "The Ultimate Beginner’s Guide to Claude AI",
-        "views": 4042204,
-        "channel": "Metics Media"
-      }
-    ],
+    "tool": "Prompting",
+    "topic": "Prompt templates for any task",
+    "pain_hook": "Blank prompt box paralysis",
+    "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
@@ -44,9 +13,9 @@
       "date": "2026-12-16",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "review a contract with claude before you sign",
-      "why": "Backlog #20 score 88.0 (demand 8, visual 7, pain-CTR 9)",
-      "long_title": "Review a contract with Claude before you sign",
+      "backlog_key": "prompt templates for any task",
+      "why": "Backlog #21 score 87.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Prompt templates for any task",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Review a contract with Claude before you sign",
-      "angle": "Full walkthrough: from the pain ('Signing things you did not understand') to a working result",
-      "title": "Review a contract with Claude before you sign"
+      "topic": "Prompt templates for any task",
+      "angle": "Full walkthrough: from the pain ('Blank prompt box paralysis') to a working result",
+      "title": "Prompt templates for any task"
     },
     {
       "day": "Wed 16 Dec",
       "date": "2026-12-16",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "review a contract with claude before you sign",
-      "why": "Backlog #20 score 88.0 (demand 8, visual 7, pain-CTR 9)",
-      "long_title": "Review a contract with Claude before you sign",
+      "backlog_key": "prompt templates for any task",
+      "why": "Backlog #21 score 87.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Prompt templates for any task",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Review a contract with Claude before you sign",
-      "angle": "Pain-point hook: Signing things you did not understand",
-      "title": "Signing things you did not understand",
-      "related_video_title": "Review a contract with Claude before you sign"
+      "topic": "Prompt templates for any task",
+      "angle": "Pain-point hook: Blank prompt box paralysis",
+      "title": "Blank prompt box paralysis",
+      "related_video_title": "Prompt templates for any task"
     },
     {
       "day": "Wed 16 Dec",
       "date": "2026-12-16",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "review a contract with claude before you sign",
-      "why": "Backlog #20 score 88.0 (demand 8, visual 7, pain-CTR 9)",
-      "long_title": "Review a contract with Claude before you sign",
+      "backlog_key": "prompt templates for any task",
+      "why": "Backlog #21 score 87.0 (demand 9, visual 8, pain-CTR 9)",
+      "long_title": "Prompt templates for any task",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Claude workflow step, day 1 of 7",
-      "title": "Claude workflow, day 1/7",
-      "related_video_title": "Review a contract with Claude before you sign"
+      "topic": "Prompting 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Prompting workflow step, day 1 of 7",
+      "title": "Prompting workflow, day 1/7",
+      "related_video_title": "Prompt templates for any task"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
