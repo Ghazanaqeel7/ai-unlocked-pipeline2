@@ -1,36 +1,46 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "dossier": {
-    "tool": "Meta",
-    "topic": "Free AI stack for a student",
-    "pain_hook": "No budget for tools",
+    "tool": "n8n",
+    "topic": "Email triage agent with n8n",
+    "pain_hook": "Inbox zero never happens",
     "evidence": [
       {
-        "title": "Meta’s New AI Personal Assistant Muse is the #1 app in the app store Here Are 10 ways to use it.",
-        "views": 181871,
-        "channel": "The Agents Boss "
+        "title": "Complete AI Automation using n8n | Build Your First Automation From Scratch in Bangla",
+        "views": 324579,
+        "channel": "Ali Hossain"
       },
       {
-        "title": "Meta Muse AI: 3 Ways to Use Its New Agent",
-        "views": 128697,
-        "channel": "Sabrina Ramonov 🍄"
+        "title": "n8n Just Made an AI Agent (and It's Open Source)",
+        "views": 2220512,
+        "channel": "NetworkChuck"
       },
       {
-        "title": "Popular bread brands are being recalled across 12 states after metal fragments were found in loaves",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTJkSm1VU0RGeGJPek5HNnhxNDNMcjBCTzQ3VEV6Ym1EeG5uUTBSa2lIQm92MFczU2JYMGNKUWM2TEh6OFh4Sk1waUxOQ2prN1lHZzdwRUV3VlZ2MFF3Y1ZYaVltcUMyOEZIM2JxdjZyeVBZX21ObWttT0t6c1RlTXZ4TU40cm5OLWE5NEQ3UkdGdW5Qak9SYkg1dw?oc=5"
+        "title": "n8n Just Made an AI Agent (and It's Open Source)",
+        "views": 2220512,
+        "channel": "NetworkChuck"
+      },
+      {
+        "title": "Build Your First AI Automation in n8n (No Code)"
+      },
+      {
+        "title": "Stop copy-pasting between apps (n8n)"
+      },
+      {
+        "title": "n8n workflow, day 1/7: the trigger"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Thu 17 Dec",
-      "date": "2026-12-17",
+      "day": "Fri 18 Dec",
+      "date": "2026-12-18",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "free ai stack for a student",
-      "why": "Backlog #22 score 87.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Free AI stack for a student",
+      "backlog_key": "email triage agent with n8n",
+      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "Email triage agent with n8n",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -45,18 +55,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Free AI stack for a student",
-      "angle": "Full walkthrough: from the pain ('No budget for tools') to a working result",
-      "title": "Free AI stack for a student"
+      "topic": "Email triage agent with n8n",
+      "angle": "Full walkthrough: from the pain ('Inbox zero never happens') to a working result",
+      "title": "Email triage agent with n8n"
     },
     {
-      "day": "Thu 17 Dec",
-      "date": "2026-12-17",
+      "day": "Fri 18 Dec",
+      "date": "2026-12-18",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "free ai stack for a student",
-      "why": "Backlog #22 score 87.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Free AI stack for a student",
+      "backlog_key": "email triage agent with n8n",
+      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "Email triage agent with n8n",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -67,19 +77,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Free AI stack for a student",
-      "angle": "Pain-point hook: No budget for tools",
-      "title": "No budget for tools",
-      "related_video_title": "Free AI stack for a student"
+      "topic": "Email triage agent with n8n",
+      "angle": "Pain-point hook: Inbox zero never happens",
+      "title": "Inbox zero never happens",
+      "related_video_title": "Email triage agent with n8n"
     },
     {
-      "day": "Thu 17 Dec",
-      "date": "2026-12-17",
+      "day": "Fri 18 Dec",
+      "date": "2026-12-18",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "free ai stack for a student",
-      "why": "Backlog #22 score 87.0 (demand 9, visual 8, pain-CTR 9)",
-      "long_title": "Free AI stack for a student",
+      "backlog_key": "email triage agent with n8n",
+      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "Email triage agent with n8n",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -90,10 +100,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Meta 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Meta workflow step, day 1 of 7",
-      "title": "Meta workflow, day 1/7",
-      "related_video_title": "Free AI stack for a student"
+      "topic": "n8n 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable n8n workflow step, day 1 of 7",
+      "title": "n8n workflow, day 1/7",
+      "related_video_title": "Email triage agent with n8n"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
