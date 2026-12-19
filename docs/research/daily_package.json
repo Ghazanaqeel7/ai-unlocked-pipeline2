@@ -1,46 +1,21 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "dossier": {
-    "tool": "n8n",
-    "topic": "Email triage agent with n8n",
-    "pain_hook": "Inbox zero never happens",
-    "evidence": [
-      {
-        "title": "Complete AI Automation using n8n | Build Your First Automation From Scratch in Bangla",
-        "views": 324579,
-        "channel": "Ali Hossain"
-      },
-      {
-        "title": "n8n Just Made an AI Agent (and It's Open Source)",
-        "views": 2220512,
-        "channel": "NetworkChuck"
-      },
-      {
-        "title": "n8n Just Made an AI Agent (and It's Open Source)",
-        "views": 2220512,
-        "channel": "NetworkChuck"
-      },
-      {
-        "title": "Build Your First AI Automation in n8n (No Code)"
-      },
-      {
-        "title": "Stop copy-pasting between apps (n8n)"
-      },
-      {
-        "title": "n8n workflow, day 1/7: the trigger"
-      }
-    ],
+    "tool": "Zapier",
+    "topic": "5 Zaps that save 5 hours a week",
+    "pain_hook": "Repetitive admin",
+    "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Fri 18 Dec",
-      "date": "2026-12-18",
+      "day": "Sat 19 Dec",
+      "date": "2026-12-19",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "email triage agent with n8n",
-      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Email triage agent with n8n",
+      "backlog_key": "5 zaps that save 5 hours a week",
+      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "5 Zaps that save 5 hours a week",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -55,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Email triage agent with n8n",
-      "angle": "Full walkthrough: from the pain ('Inbox zero never happens') to a working result",
-      "title": "Email triage agent with n8n"
+      "topic": "5 Zaps that save 5 hours a week",
+      "angle": "Full walkthrough: from the pain ('Repetitive admin') to a working result",
+      "title": "5 Zaps that save 5 hours a week"
     },
     {
-      "day": "Fri 18 Dec",
-      "date": "2026-12-18",
+      "day": "Sat 19 Dec",
+      "date": "2026-12-19",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "email triage agent with n8n",
-      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Email triage agent with n8n",
+      "backlog_key": "5 zaps that save 5 hours a week",
+      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "5 Zaps that save 5 hours a week",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -77,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Email triage agent with n8n",
-      "angle": "Pain-point hook: Inbox zero never happens",
-      "title": "Inbox zero never happens",
-      "related_video_title": "Email triage agent with n8n"
+      "topic": "5 Zaps that save 5 hours a week",
+      "angle": "Pain-point hook: Repetitive admin",
+      "title": "Repetitive admin",
+      "related_video_title": "5 Zaps that save 5 hours a week"
     },
     {
-      "day": "Fri 18 Dec",
-      "date": "2026-12-18",
+      "day": "Sat 19 Dec",
+      "date": "2026-12-19",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "email triage agent with n8n",
-      "why": "Backlog #23 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Email triage agent with n8n",
+      "backlog_key": "5 zaps that save 5 hours a week",
+      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
+      "long_title": "5 Zaps that save 5 hours a week",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -100,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "n8n 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable n8n workflow step, day 1 of 7",
-      "title": "n8n workflow, day 1/7",
-      "related_video_title": "Email triage agent with n8n"
+      "topic": "Zapier 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Zapier workflow step, day 1 of 7",
+      "title": "Zapier workflow, day 1/7",
+      "related_video_title": "5 Zaps that save 5 hours a week"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
