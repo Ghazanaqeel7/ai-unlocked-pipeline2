@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "dossier": {
-    "tool": "Zapier",
-    "topic": "5 Zaps that save 5 hours a week",
-    "pain_hook": "Repetitive admin",
+    "tool": "Midjourney",
+    "topic": "Midjourney prompts for product photos",
+    "pain_hook": "Product photos cost too much",
     "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sat 19 Dec",
-      "date": "2026-12-19",
+      "day": "Sun 20 Dec",
+      "date": "2026-12-20",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "5 zaps that save 5 hours a week",
-      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "5 Zaps that save 5 hours a week",
+      "backlog_key": "midjourney prompts for product photos",
+      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Midjourney prompts for product photos",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "5 Zaps that save 5 hours a week",
-      "angle": "Full walkthrough: from the pain ('Repetitive admin') to a working result",
-      "title": "5 Zaps that save 5 hours a week"
+      "topic": "Midjourney prompts for product photos",
+      "angle": "Full walkthrough: from the pain ('Product photos cost too much') to a working result",
+      "title": "Midjourney prompts for product photos"
     },
     {
-      "day": "Sat 19 Dec",
-      "date": "2026-12-19",
+      "day": "Sun 20 Dec",
+      "date": "2026-12-20",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "5 zaps that save 5 hours a week",
-      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "5 Zaps that save 5 hours a week",
+      "backlog_key": "midjourney prompts for product photos",
+      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Midjourney prompts for product photos",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "5 Zaps that save 5 hours a week",
-      "angle": "Pain-point hook: Repetitive admin",
-      "title": "Repetitive admin",
-      "related_video_title": "5 Zaps that save 5 hours a week"
+      "topic": "Midjourney prompts for product photos",
+      "angle": "Pain-point hook: Product photos cost too much",
+      "title": "Product photos cost too much",
+      "related_video_title": "Midjourney prompts for product photos"
     },
     {
-      "day": "Sat 19 Dec",
-      "date": "2026-12-19",
+      "day": "Sun 20 Dec",
+      "date": "2026-12-20",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "5 zaps that save 5 hours a week",
-      "why": "Backlog #24 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "5 Zaps that save 5 hours a week",
+      "backlog_key": "midjourney prompts for product photos",
+      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Midjourney prompts for product photos",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Zapier 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Zapier workflow step, day 1 of 7",
-      "title": "Zapier workflow, day 1/7",
-      "related_video_title": "5 Zaps that save 5 hours a week"
+      "topic": "Midjourney 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Midjourney workflow step, day 1 of 7",
+      "title": "Midjourney workflow, day 1/7",
+      "related_video_title": "Midjourney prompts for product photos"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."

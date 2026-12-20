@@ -916,17 +916,45 @@
    "brands": {
     "samsung": 1
    }
+  },
+  {
+   "date": "2026-12-20",
+   "words": {
+    "chatgpt": 29,
+    "claude": 18,
+    "full": 15,
+    "free": 10,
+    "tutorial": 10,
+    "automation": 10,
+    "course": 9,
+    "create": 8,
+    "guide": 8,
+    "build": 8,
+    "trick": 7,
+    "need": 7,
+    "insane": 7,
+    "tools": 7,
+    "use": 7,
+    "agent": 7,
+    "learn": 7,
+    "complete": 7,
+    "beginners": 7,
+    "codes": 6,
+    "step-by-step": 6,
+    "using": 6,
+    "beginner": 6,
+    "minutes": 6,
+    "studytips": 5
+   },
+   "brands": {
+    "google": 2,
+    "samsung": 1
+   }
   }
  ],
  "rising": {
   "words": {
    "rising": [
-    {
-     "name": "study",
-     "now": 31,
-     "before": 14,
-     "change": 17
-    },
     {
      "name": "hack",
      "now": 17,
@@ -934,40 +962,22 @@
      "change": 17
     },
     {
-     "name": "videos",
-     "now": 21,
-     "before": 5,
-     "change": 16
-    },
-    {
      "name": "insane",
-     "now": 44,
+     "now": 46,
      "before": 31,
-     "change": 13
+     "change": 15
     },
     {
-     "name": "guide",
-     "now": 55,
-     "before": 42,
-     "change": 13
-    },
-    {
-     "name": "complete",
-     "now": 55,
-     "before": 45,
-     "change": 10
+     "name": "step-by-step",
+     "now": 12,
+     "before": 0,
+     "change": 12
     },
     {
      "name": "claude",
-     "now": 106,
-     "before": 98,
-     "change": 8
-    },
-    {
-     "name": "need",
-     "now": 45,
-     "before": 38,
-     "change": 7
+     "now": 110,
+     "before": 100,
+     "change": 10
     },
     {
      "name": "workflow",
@@ -976,10 +986,16 @@
      "change": 7
     },
     {
-     "name": "step-by-step",
-     "now": 6,
-     "before": 0,
-     "change": 6
+     "name": "complete",
+     "now": 54,
+     "before": 47,
+     "change": 7
+    },
+    {
+     "name": "study",
+     "now": 26,
+     "before": 19,
+     "change": 7
     },
     {
      "name": "best",
@@ -988,48 +1004,60 @@
      "change": 6
     },
     {
-     "name": "automation",
-     "now": 64,
-     "before": 60,
-     "change": 4
+     "name": "videos",
+     "now": 16,
+     "before": 10,
+     "change": 6
+    },
+    {
+     "name": "need",
+     "now": 45,
+     "before": 40,
+     "change": 5
+    },
+    {
+     "name": "guide",
+     "now": 54,
+     "before": 51,
+     "change": 3
+    },
+    {
+     "name": "tutorial",
+     "now": 69,
+     "before": 66,
+     "change": 3
     }
    ],
    "falling": [
     {
-     "name": "studytips",
-     "now": 5,
-     "before": 29,
-     "change": -24
-    },
-    {
      "name": "agents",
-     "now": 25,
-     "before": 42,
-     "change": -17
+     "now": 19,
+     "before": 41,
+     "change": -22
     },
     {
-     "name": "course",
-     "now": 52,
-     "before": 68,
-     "change": -16
+     "name": "studytips",
+     "now": 10,
+     "before": 24,
+     "change": -14
     },
     {
      "name": "codes",
-     "now": 40,
+     "now": 39,
      "before": 52,
+     "change": -13
+    },
+    {
+     "name": "course",
+     "now": 53,
+     "before": 66,
+     "change": -13
+    },
+    {
+     "name": "learn",
+     "now": 58,
+     "before": 70,
      "change": -12
-    },
-    {
-     "name": "using",
-     "now": 10,
-     "before": 21,
-     "change": -11
-    },
-    {
-     "name": "pro",
-     "now": 0,
-     "before": 10,
-     "change": -10
     },
     {
      "name": "students",
@@ -1038,29 +1066,35 @@
      "change": -10
     },
     {
-     "name": "learn",
-     "now": 61,
-     "before": 70,
-     "change": -9
+     "name": "trick",
+     "now": 37,
+     "before": 44,
+     "change": -7
+    },
+    {
+     "name": "chatgpt",
+     "now": 165,
+     "before": 172,
+     "change": -7
     }
    ],
    "steady": [
     {
      "name": "chatgpt",
-     "now": 162,
-     "before": 169,
+     "now": 165,
+     "before": 172,
      "change": -7
     },
     {
      "name": "claude",
-     "now": 106,
-     "before": 98,
-     "change": 8
+     "now": 110,
+     "before": 100,
+     "change": 10
     },
     {
      "name": "full",
-     "now": 93,
-     "before": 97,
+     "now": 94,
+     "before": 98,
      "change": -4
     },
     {
@@ -1072,50 +1106,50 @@
     {
      "name": "automation",
      "now": 64,
-     "before": 60,
-     "change": 4
-    },
-    {
-     "name": "learn",
-     "now": 61,
-     "before": 70,
-     "change": -9
+     "before": 62,
+     "change": 2
     },
     {
      "name": "free",
-     "now": 59,
-     "before": 64,
-     "change": -5
+     "now": 61,
+     "before": 63,
+     "change": -2
     },
     {
-     "name": "create",
-     "now": 56,
-     "before": 53,
-     "change": 3
+     "name": "learn",
+     "now": 58,
+     "before": 70,
+     "change": -12
     },
     {
      "name": "build",
      "now": 56,
-     "before": 63,
-     "change": -7
-    },
-    {
-     "name": "guide",
-     "now": 55,
-     "before": 42,
-     "change": 13
+     "before": 62,
+     "change": -6
     },
     {
      "name": "complete",
-     "now": 55,
-     "before": 45,
-     "change": 10
+     "now": 54,
+     "before": 47,
+     "change": 7
     },
     {
-     "name": "beginner",
+     "name": "guide",
      "now": 54,
-     "before": 53,
-     "change": 1
+     "before": 51,
+     "change": 3
+    },
+    {
+     "name": "create",
+     "now": 54,
+     "before": 56,
+     "change": -2
+    },
+    {
+     "name": "course",
+     "now": 53,
+     "before": 66,
+     "change": -13
     }
    ]
   },
@@ -1123,20 +1157,20 @@
    "rising": [
     {
      "name": "google",
-     "now": 3,
+     "now": 5,
      "before": 1,
-     "change": 2
+     "change": 4
+    },
+    {
+     "name": "samsung",
+     "now": 4,
+     "before": 1,
+     "change": 3
     },
     {
      "name": "apple",
      "now": 1,
      "before": 0,
-     "change": 1
-    },
-    {
-     "name": "samsung",
-     "now": 3,
-     "before": 2,
      "change": 1
     }
    ],
@@ -1144,45 +1178,45 @@
    "steady": [
     {
      "name": "google",
-     "now": 3,
+     "now": 5,
      "before": 1,
-     "change": 2
+     "change": 4
     },
     {
      "name": "samsung",
-     "now": 3,
-     "before": 2,
-     "change": 1
+     "now": 4,
+     "before": 1,
+     "change": 3
     }
    ]
   }
  },
  "patterns": {
   "shorts": {
-   "count": 53,
+   "count": 56,
    "question": 0.02,
-   "why_how": 0.11,
-   "number": 0.51,
+   "why_how": 0.09,
+   "number": 0.5,
    "money": 0.0,
-   "caps_word": 0.21,
-   "emoji": 0.53,
-   "brand": 0.02,
-   "median_seconds": 45,
+   "caps_word": 0.2,
+   "emoji": 0.57,
+   "brand": 0.04,
+   "median_seconds": 46,
    "median_words": 11
   },
   "long": {
    "count": 60,
-   "question": 0.05,
-   "why_how": 0.27,
+   "question": 0.03,
+   "why_how": 0.25,
    "number": 0.55,
-   "money": 0.02,
-   "caps_word": 0.27,
+   "money": 0.0,
+   "caps_word": 0.28,
    "emoji": 0.03,
-   "brand": 0.0,
-   "median_seconds": 1265,
+   "brand": 0.02,
+   "median_seconds": 1293,
    "median_words": 11
   }
  },
- "days_of_memory": 28,
- "updated": "2026-12-19T05:56:45Z"
+ "days_of_memory": 29,
+ "updated": "2026-12-20T05:56:11Z"
 }
