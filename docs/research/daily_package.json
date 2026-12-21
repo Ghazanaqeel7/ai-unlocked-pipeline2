@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "dossier": {
     "tool": "Midjourney",
-    "topic": "Midjourney prompts for product photos",
-    "pain_hook": "Product photos cost too much",
+    "topic": "Consistent characters in Midjourney",
+    "pain_hook": "Every image looks different",
     "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sun 20 Dec",
-      "date": "2026-12-20",
+      "day": "Mon 21 Dec",
+      "date": "2026-12-21",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "midjourney prompts for product photos",
-      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Midjourney prompts for product photos",
+      "backlog_key": "consistent characters in midjourney",
+      "why": "Backlog #26 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Consistent characters in Midjourney",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Midjourney prompts for product photos",
-      "angle": "Full walkthrough: from the pain ('Product photos cost too much') to a working result",
-      "title": "Midjourney prompts for product photos"
+      "topic": "Consistent characters in Midjourney",
+      "angle": "Full walkthrough: from the pain ('Every image looks different') to a working result",
+      "title": "Consistent characters in Midjourney"
     },
     {
-      "day": "Sun 20 Dec",
-      "date": "2026-12-20",
+      "day": "Mon 21 Dec",
+      "date": "2026-12-21",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "midjourney prompts for product photos",
-      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Midjourney prompts for product photos",
+      "backlog_key": "consistent characters in midjourney",
+      "why": "Backlog #26 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Consistent characters in Midjourney",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Midjourney prompts for product photos",
-      "angle": "Pain-point hook: Product photos cost too much",
-      "title": "Product photos cost too much",
-      "related_video_title": "Midjourney prompts for product photos"
+      "topic": "Consistent characters in Midjourney",
+      "angle": "Pain-point hook: Every image looks different",
+      "title": "Every image looks different",
+      "related_video_title": "Consistent characters in Midjourney"
     },
     {
-      "day": "Sun 20 Dec",
-      "date": "2026-12-20",
+      "day": "Mon 21 Dec",
+      "date": "2026-12-21",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "midjourney prompts for product photos",
-      "why": "Backlog #25 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Midjourney prompts for product photos",
+      "backlog_key": "consistent characters in midjourney",
+      "why": "Backlog #26 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Consistent characters in Midjourney",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -78,7 +78,7 @@
       "topic": "Midjourney 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable Midjourney workflow step, day 1 of 7",
       "title": "Midjourney workflow, day 1/7",
-      "related_video_title": "Midjourney prompts for product photos"
+      "related_video_title": "Consistent characters in Midjourney"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
