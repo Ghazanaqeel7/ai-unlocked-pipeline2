@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-12-07T09:31:27Z",
-          "msg": "🔎 Research update tayyar (dashboard → Research)"
-        },
-        {
           "t": "2026-12-07T09:31:29Z",
           "msg": "🔥 Top Short: \"I Ask The Tricky Questions from chat Gpt💀🔥#chatgpt #yt\" — 35.1M views, 15.0x apne channel se zyada"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-21T06:57:39Z",
           "msg": "🎬 Top lambi video: \"Learn AI Basics in 10 Mins | Complete Beginner Guide | Basics to Advan\" — 1.2M views, 101.0x"
+        },
+        {
+          "t": "2026-12-21T06:57:41Z",
+          "msg": "🏷 Garam words: chatgpt, trick, codes, claude, need, tricks, hacks, exam"
         }
       ],
-      "progress_count": 27
+      "progress_count": 28
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
