@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "dossier": {
-    "tool": "Gamma",
-    "topic": "Gamma: full presentation from a prompt",
-    "pain_hook": "Presentation due tomorrow",
+    "tool": "Runway",
+    "topic": "Runway: turn a photo into a video clip",
+    "pain_hook": "Stock footage looks fake",
     "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Tue 22 Dec",
-      "date": "2026-12-22",
+      "day": "Wed 23 Dec",
+      "date": "2026-12-23",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "gamma full presentation from a prompt",
-      "why": "Backlog #27 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Gamma: full presentation from a prompt",
+      "backlog_key": "runway turn a photo into a video clip",
+      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Runway: turn a photo into a video clip",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Gamma: full presentation from a prompt",
-      "angle": "Full walkthrough: from the pain ('Presentation due tomorrow') to a working result",
-      "title": "Gamma: full presentation from a prompt"
+      "topic": "Runway: turn a photo into a video clip",
+      "angle": "Full walkthrough: from the pain ('Stock footage looks fake') to a working result",
+      "title": "Runway: turn a photo into a video clip"
     },
     {
-      "day": "Tue 22 Dec",
-      "date": "2026-12-22",
+      "day": "Wed 23 Dec",
+      "date": "2026-12-23",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "gamma full presentation from a prompt",
-      "why": "Backlog #27 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Gamma: full presentation from a prompt",
+      "backlog_key": "runway turn a photo into a video clip",
+      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Runway: turn a photo into a video clip",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Gamma: full presentation from a prompt",
-      "angle": "Pain-point hook: Presentation due tomorrow",
-      "title": "Presentation due tomorrow",
-      "related_video_title": "Gamma: full presentation from a prompt"
+      "topic": "Runway: turn a photo into a video clip",
+      "angle": "Pain-point hook: Stock footage looks fake",
+      "title": "Stock footage looks fake",
+      "related_video_title": "Runway: turn a photo into a video clip"
     },
     {
-      "day": "Tue 22 Dec",
-      "date": "2026-12-22",
+      "day": "Wed 23 Dec",
+      "date": "2026-12-23",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "gamma full presentation from a prompt",
-      "why": "Backlog #27 score 86.0 (demand 8, visual 9, pain-CTR 9)",
-      "long_title": "Gamma: full presentation from a prompt",
+      "backlog_key": "runway turn a photo into a video clip",
+      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "Runway: turn a photo into a video clip",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Gamma 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Gamma workflow step, day 1 of 7",
-      "title": "Gamma workflow, day 1/7",
-      "related_video_title": "Gamma: full presentation from a prompt"
+      "topic": "Runway 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Runway workflow step, day 1 of 7",
+      "title": "Runway workflow, day 1/7",
+      "related_video_title": "Runway: turn a photo into a video clip"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
