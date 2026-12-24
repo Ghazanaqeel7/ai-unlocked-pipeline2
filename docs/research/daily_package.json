@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "dossier": {
     "tool": "Runway",
-    "topic": "Runway: turn a photo into a video clip",
-    "pain_hook": "Stock footage looks fake",
+    "topic": "AI video editing for beginners",
+    "pain_hook": "Editing takes days",
     "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Wed 23 Dec",
-      "date": "2026-12-23",
+      "day": "Thu 24 Dec",
+      "date": "2026-12-24",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "runway turn a photo into a video clip",
-      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Runway: turn a photo into a video clip",
+      "backlog_key": "ai video editing for beginners",
+      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "AI video editing for beginners",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Runway: turn a photo into a video clip",
-      "angle": "Full walkthrough: from the pain ('Stock footage looks fake') to a working result",
-      "title": "Runway: turn a photo into a video clip"
+      "topic": "AI video editing for beginners",
+      "angle": "Full walkthrough: from the pain ('Editing takes days') to a working result",
+      "title": "AI video editing for beginners"
     },
     {
-      "day": "Wed 23 Dec",
-      "date": "2026-12-23",
+      "day": "Thu 24 Dec",
+      "date": "2026-12-24",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "runway turn a photo into a video clip",
-      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Runway: turn a photo into a video clip",
+      "backlog_key": "ai video editing for beginners",
+      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "AI video editing for beginners",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Runway: turn a photo into a video clip",
-      "angle": "Pain-point hook: Stock footage looks fake",
-      "title": "Stock footage looks fake",
-      "related_video_title": "Runway: turn a photo into a video clip"
+      "topic": "AI video editing for beginners",
+      "angle": "Pain-point hook: Editing takes days",
+      "title": "Editing takes days",
+      "related_video_title": "AI video editing for beginners"
     },
     {
-      "day": "Wed 23 Dec",
-      "date": "2026-12-23",
+      "day": "Thu 24 Dec",
+      "date": "2026-12-24",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "runway turn a photo into a video clip",
-      "why": "Backlog #28 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "Runway: turn a photo into a video clip",
+      "backlog_key": "ai video editing for beginners",
+      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
+      "long_title": "AI video editing for beginners",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -78,7 +78,7 @@
       "topic": "Runway 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable Runway workflow step, day 1 of 7",
       "title": "Runway workflow, day 1/7",
-      "related_video_title": "Runway: turn a photo into a video clip"
+      "related_video_title": "AI video editing for beginners"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
