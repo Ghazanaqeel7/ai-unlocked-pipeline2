@@ -1,21 +1,52 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "dossier": {
-    "tool": "Runway",
-    "topic": "AI video editing for beginners",
-    "pain_hook": "Editing takes days",
-    "evidence": [],
+    "tool": "ChatGPT",
+    "topic": "Voice mode as a language tutor",
+    "pain_hook": "Language apps are not working for you",
+    "evidence": [
+      {
+        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
+        "views": 2833049,
+        "channel": "Sruthified"
+      },
+      {
+        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
+        "views": 2681247,
+        "channel": "Rise By Rehan"
+      },
+      {
+        "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
+        "views": 885232,
+        "channel": "Aman Makes Things"
+      },
+      {
+        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
+        "views": 460951,
+        "channel": "Vijay Tiwari"
+      },
+      {
+        "title": "Secret ChatGPT Tricks 🤫 | Hidden ChatGPT Features Everyone Should Know #shorts",
+        "views": 1012295,
+        "channel": "Ansh Soni"
+      },
+      {
+        "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
+        "views": 569008,
+        "channel": "Vikas Thakur"
+      }
+    ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Thu 24 Dec",
-      "date": "2026-12-24",
+      "day": "Fri 25 Dec",
+      "date": "2026-12-25",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai video editing for beginners",
-      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "AI video editing for beginners",
+      "backlog_key": "voice mode as a language tutor",
+      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Voice mode as a language tutor",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "AI video editing for beginners",
-      "angle": "Full walkthrough: from the pain ('Editing takes days') to a working result",
-      "title": "AI video editing for beginners"
+      "topic": "Voice mode as a language tutor",
+      "angle": "Full walkthrough: from the pain ('Language apps are not working for you') to a working result",
+      "title": "Voice mode as a language tutor"
     },
     {
-      "day": "Thu 24 Dec",
-      "date": "2026-12-24",
+      "day": "Fri 25 Dec",
+      "date": "2026-12-25",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai video editing for beginners",
-      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "AI video editing for beginners",
+      "backlog_key": "voice mode as a language tutor",
+      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Voice mode as a language tutor",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "AI video editing for beginners",
-      "angle": "Pain-point hook: Editing takes days",
-      "title": "Editing takes days",
-      "related_video_title": "AI video editing for beginners"
+      "topic": "Voice mode as a language tutor",
+      "angle": "Pain-point hook: Language apps are not working for you",
+      "title": "Language apps are not working for you",
+      "related_video_title": "Voice mode as a language tutor"
     },
     {
-      "day": "Thu 24 Dec",
-      "date": "2026-12-24",
+      "day": "Fri 25 Dec",
+      "date": "2026-12-25",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "ai video editing for beginners",
-      "why": "Backlog #29 score 86.0 (demand 8, visual 10, pain-CTR 8)",
-      "long_title": "AI video editing for beginners",
+      "backlog_key": "voice mode as a language tutor",
+      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Voice mode as a language tutor",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Runway 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Runway workflow step, day 1 of 7",
-      "title": "Runway workflow, day 1/7",
-      "related_video_title": "AI video editing for beginners"
+      "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
+      "title": "ChatGPT workflow, day 1/7",
+      "related_video_title": "Voice mode as a language tutor"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
