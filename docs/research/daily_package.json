@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "dossier": {
     "tool": "ChatGPT",
-    "topic": "Voice mode as a language tutor",
-    "pain_hook": "Language apps are not working for you",
+    "topic": "Write a full week of LinkedIn posts in 10 minutes",
+    "pain_hook": "Posting consistently feels impossible",
     "evidence": [
       {
         "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2833049,
+        "views": 2847912,
         "channel": "Sruthified"
       },
       {
+        "title": "ChatGPT Can Predict Your Exam Questions? (7 Years of PYQs Test)",
+        "views": 3148102,
+        "channel": "Chandan Yadav"
+      },
+      {
         "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 2681247,
+        "views": 2697310,
         "channel": "Rise By Rehan"
       },
       {
         "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
-        "views": 885232,
+        "views": 901080,
         "channel": "Aman Makes Things"
       },
       {
         "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 460951,
+        "views": 469497,
         "channel": "Vijay Tiwari"
       },
       {
         "title": "Secret ChatGPT Tricks 🤫 | Hidden ChatGPT Features Everyone Should Know #shorts",
-        "views": 1012295,
+        "views": 1050074,
         "channel": "Ansh Soni"
-      },
-      {
-        "title": "100+ ChatGPT Codes to Transform Your Photos 🤯🔥 #shorts",
-        "views": 569008,
-        "channel": "Vikas Thakur"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Fri 25 Dec",
-      "date": "2026-12-25",
+      "day": "Sat 26 Dec",
+      "date": "2026-12-26",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "voice mode as a language tutor",
-      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Voice mode as a language tutor",
+      "backlog_key": "write a full week of linkedin posts in 10 minutes",
+      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Voice mode as a language tutor",
-      "angle": "Full walkthrough: from the pain ('Language apps are not working for you') to a working result",
-      "title": "Voice mode as a language tutor"
+      "topic": "Write a full week of LinkedIn posts in 10 minutes",
+      "angle": "Full walkthrough: from the pain ('Posting consistently feels impossible') to a working result",
+      "title": "Write a full week of LinkedIn posts in 10 minutes"
     },
     {
-      "day": "Fri 25 Dec",
-      "date": "2026-12-25",
+      "day": "Sat 26 Dec",
+      "date": "2026-12-26",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "voice mode as a language tutor",
-      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Voice mode as a language tutor",
+      "backlog_key": "write a full week of linkedin posts in 10 minutes",
+      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Voice mode as a language tutor",
-      "angle": "Pain-point hook: Language apps are not working for you",
-      "title": "Language apps are not working for you",
-      "related_video_title": "Voice mode as a language tutor"
+      "topic": "Write a full week of LinkedIn posts in 10 minutes",
+      "angle": "Pain-point hook: Posting consistently feels impossible",
+      "title": "Posting consistently feels impossible",
+      "related_video_title": "Write a full week of LinkedIn posts in 10 minutes"
     },
     {
-      "day": "Fri 25 Dec",
-      "date": "2026-12-25",
+      "day": "Sat 26 Dec",
+      "date": "2026-12-26",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "voice mode as a language tutor",
-      "why": "Backlog #30 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Voice mode as a language tutor",
+      "backlog_key": "write a full week of linkedin posts in 10 minutes",
+      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -109,7 +109,7 @@
       "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
       "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
       "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Voice mode as a language tutor"
+      "related_video_title": "Write a full week of LinkedIn posts in 10 minutes"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
