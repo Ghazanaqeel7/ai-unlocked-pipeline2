@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "dossier": {
-    "tool": "ChatGPT",
-    "topic": "Write a full week of LinkedIn posts in 10 minutes",
-    "pain_hook": "Posting consistently feels impossible",
+    "tool": "Claude",
+    "topic": "Claude for research with web search",
+    "pain_hook": "Research takes days",
     "evidence": [
       {
-        "title": "ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech hacks tricks",
-        "views": 2847912,
-        "channel": "Sruthified"
+        "title": "A CLAUDE ENGINEER JUST REVEALED THIS POWERFUL PROMPT! #prompt #promptengineering",
+        "views": 188073,
+        "channel": "Bruno Souza"
       },
       {
-        "title": "ChatGPT Can Predict Your Exam Questions? (7 Years of PYQs Test)",
-        "views": 3148102,
-        "channel": "Chandan Yadav"
+        "title": "AI Has A Secret Language We Can't Decipher #AI #claude #openai",
+        "views": 852376,
+        "channel": "Brennen Barney"
       },
       {
-        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 2697310,
-        "channel": "Rise By Rehan"
+        "title": "He Hacked ChatGPT, Claude & Gemini Using Only Words 🤯 | Pliny AI Jailbreak Explained",
+        "views": 142044,
+        "channel": "Tech Vansh"
       },
       {
-        "title": "🔥 4 INSANE ChatGPT Photo Editing Codes You NEED to Try! 🤯 #viral #chatgpt #viralai",
-        "views": 901080,
-        "channel": "Aman Makes Things"
+        "title": "ChatGPT Astra 6.3 reads HIDDEN MESSAGES. Never write anything on camera again.#chatgpt #claude #ai",
+        "views": 101818,
+        "channel": "Tony"
       },
       {
-        "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
-        "views": 469497,
-        "channel": "Vijay Tiwari"
+        "title": "The 5 Most Installed Claude Skills of 2026",
+        "views": 117799,
+        "channel": "Billy Builds"
       },
       {
-        "title": "Secret ChatGPT Tricks 🤫 | Hidden ChatGPT Features Everyone Should Know #shorts",
-        "views": 1050074,
-        "channel": "Ansh Soni"
+        "title": "Learn AI From Zero in 2027 | Automations, Voice Agents, SaaS, Claude Code & Client Hunting",
+        "views": 1764369,
+        "channel": "Kamran AI Insights"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sat 26 Dec",
-      "date": "2026-12-26",
+      "day": "Sun 27 Dec",
+      "date": "2026-12-27",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "write a full week of linkedin posts in 10 minutes",
-      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
+      "backlog_key": "claude for research with web search",
+      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Claude for research with web search",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Write a full week of LinkedIn posts in 10 minutes",
-      "angle": "Full walkthrough: from the pain ('Posting consistently feels impossible') to a working result",
-      "title": "Write a full week of LinkedIn posts in 10 minutes"
+      "topic": "Claude for research with web search",
+      "angle": "Full walkthrough: from the pain ('Research takes days') to a working result",
+      "title": "Claude for research with web search"
     },
     {
-      "day": "Sat 26 Dec",
-      "date": "2026-12-26",
+      "day": "Sun 27 Dec",
+      "date": "2026-12-27",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "write a full week of linkedin posts in 10 minutes",
-      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
+      "backlog_key": "claude for research with web search",
+      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Claude for research with web search",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Write a full week of LinkedIn posts in 10 minutes",
-      "angle": "Pain-point hook: Posting consistently feels impossible",
-      "title": "Posting consistently feels impossible",
-      "related_video_title": "Write a full week of LinkedIn posts in 10 minutes"
+      "topic": "Claude for research with web search",
+      "angle": "Pain-point hook: Research takes days",
+      "title": "Research takes days",
+      "related_video_title": "Claude for research with web search"
     },
     {
-      "day": "Sat 26 Dec",
-      "date": "2026-12-26",
+      "day": "Sun 27 Dec",
+      "date": "2026-12-27",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "write a full week of linkedin posts in 10 minutes",
-      "why": "Backlog #31 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Write a full week of LinkedIn posts in 10 minutes",
+      "backlog_key": "claude for research with web search",
+      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Claude for research with web search",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "ChatGPT 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable ChatGPT workflow step, day 1 of 7",
-      "title": "ChatGPT workflow, day 1/7",
-      "related_video_title": "Write a full week of LinkedIn posts in 10 minutes"
+      "topic": "Claude 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Claude workflow step, day 1 of 7",
+      "title": "Claude workflow, day 1/7",
+      "related_video_title": "Claude for research with web search"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
