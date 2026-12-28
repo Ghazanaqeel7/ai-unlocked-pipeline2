@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "dossier": {
-    "tool": "Claude",
-    "topic": "Claude for research with web search",
-    "pain_hook": "Research takes days",
+    "tool": "Study",
+    "topic": "Learn any language with AI conversations",
+    "pain_hook": "Not speaking after months",
     "evidence": [
       {
-        "title": "A CLAUDE ENGINEER JUST REVEALED THIS POWERFUL PROMPT! #prompt #promptengineering",
-        "views": 188073,
-        "channel": "Bruno Souza"
+        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
+        "views": 2735474,
+        "channel": "Rise By Rehan"
       },
       {
-        "title": "AI Has A Secret Language We Can't Decipher #AI #claude #openai",
-        "views": 852376,
-        "channel": "Brennen Barney"
+        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
+        "views": 1419176,
+        "channel": "Rise By Rehan"
       },
       {
-        "title": "He Hacked ChatGPT, Claude & Gemini Using Only Words 🤯 | Pliny AI Jailbreak Explained",
-        "views": 142044,
-        "channel": "Tech Vansh"
+        "title": "3 ChatGPT Codes to Study Smarter 🎯 #chatgpt #viralshorts",
+        "views": 1255544,
+        "channel": "Rise By Rehan"
       },
       {
-        "title": "ChatGPT Astra 6.3 reads HIDDEN MESSAGES. Never write anything on camera again.#chatgpt #claude #ai",
-        "views": 101818,
-        "channel": "Tony"
+        "title": "3 Secret ChatGPT Codes for Students 🤫 #studytips #chatgpt",
+        "views": 1007133,
+        "channel": "Rise By Rehan"
       },
       {
-        "title": "The 5 Most Installed Claude Skills of 2026",
-        "views": 117799,
-        "channel": "Billy Builds"
+        "title": "ChatGPT Secret Codes Every Student Must Know🧠 #studytips #chatgpt",
+        "views": 2007441,
+        "channel": "Career with Pooja "
       },
       {
-        "title": "Learn AI From Zero in 2027 | Automations, Voice Agents, SaaS, Claude Code & Client Hunting",
-        "views": 1764369,
-        "channel": "Kamran AI Insights"
+        "title": "ChatGPT Biggest Exam hack 📖🤯 #ai #aiwebsites #chatgpt #exam #study # #marketing #hack",
+        "views": 294416,
+        "channel": "Marketing ka Thekedar "
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Sun 27 Dec",
-      "date": "2026-12-27",
+      "day": "Mon 28 Dec",
+      "date": "2026-12-28",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude for research with web search",
-      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Claude for research with web search",
+      "backlog_key": "learn any language with ai conversations",
+      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Learn any language with AI conversations",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +61,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Claude for research with web search",
-      "angle": "Full walkthrough: from the pain ('Research takes days') to a working result",
-      "title": "Claude for research with web search"
+      "topic": "Learn any language with AI conversations",
+      "angle": "Full walkthrough: from the pain ('Not speaking after months') to a working result",
+      "title": "Learn any language with AI conversations"
     },
     {
-      "day": "Sun 27 Dec",
-      "date": "2026-12-27",
+      "day": "Mon 28 Dec",
+      "date": "2026-12-28",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude for research with web search",
-      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Claude for research with web search",
+      "backlog_key": "learn any language with ai conversations",
+      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Learn any language with AI conversations",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +83,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude for research with web search",
-      "angle": "Pain-point hook: Research takes days",
-      "title": "Research takes days",
-      "related_video_title": "Claude for research with web search"
+      "topic": "Learn any language with AI conversations",
+      "angle": "Pain-point hook: Not speaking after months",
+      "title": "Not speaking after months",
+      "related_video_title": "Learn any language with AI conversations"
     },
     {
-      "day": "Sun 27 Dec",
-      "date": "2026-12-27",
+      "day": "Mon 28 Dec",
+      "date": "2026-12-28",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude for research with web search",
-      "why": "Backlog #32 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Claude for research with web search",
+      "backlog_key": "learn any language with ai conversations",
+      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
+      "long_title": "Learn any language with AI conversations",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +106,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Claude workflow step, day 1 of 7",
-      "title": "Claude workflow, day 1/7",
-      "related_video_title": "Claude for research with web search"
+      "topic": "Study 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Study workflow step, day 1 of 7",
+      "title": "Study workflow, day 1/7",
+      "related_video_title": "Learn any language with AI conversations"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
