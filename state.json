@@ -113,10 +113,6 @@
     "research": {
       "progress": [
         {
-          "t": "2026-12-14T15:20:06Z",
-          "msg": "🔥 Top Short: \"ChatGPT new trick😱😝 #sruthified #trending #funny relatable Tamil #tech\" — 2.7M views, 39.5x apne channel se zyada"
-        },
-        {
           "t": "2026-12-14T15:20:07Z",
           "msg": "🎬 Top lambi video: \"Full Walkthrough: Workflow for AI Coding — Matt Pocock\" — 2.3M views, 72.4x"
         },
@@ -171,9 +167,13 @@
         {
           "t": "2026-12-28T07:48:23Z",
           "msg": "🏷 Garam words: chatgpt, codes, tricks, trick, studytips, study, claude, editing"
+        },
+        {
+          "t": "2026-12-28T07:48:24Z",
+          "msg": "👀 NetworkChuck: \"n8n Just Made an AI Agent (and It's Open Source)\" 10.0x chali"
         }
       ],
-      "progress_count": 34
+      "progress_count": 35
     },
     "001-launch-ai-workflow-short": {
       "status": "video_ready",
