@@ -1,52 +1,21 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "dossier": {
-    "tool": "Study",
-    "topic": "Learn any language with AI conversations",
-    "pain_hook": "Not speaking after months",
-    "evidence": [
-      {
-        "title": "3 ChatGPT Study Hacks for Exam preparation 🎯 #chatgpt #studytips",
-        "views": 2735474,
-        "channel": "Rise By Rehan"
-      },
-      {
-        "title": "3 ChatGPT Secret Commands for Students 🤫 #studytips #viralshorts",
-        "views": 1419176,
-        "channel": "Rise By Rehan"
-      },
-      {
-        "title": "3 ChatGPT Codes to Study Smarter 🎯 #chatgpt #viralshorts",
-        "views": 1255544,
-        "channel": "Rise By Rehan"
-      },
-      {
-        "title": "3 Secret ChatGPT Codes for Students 🤫 #studytips #chatgpt",
-        "views": 1007133,
-        "channel": "Rise By Rehan"
-      },
-      {
-        "title": "ChatGPT Secret Codes Every Student Must Know🧠 #studytips #chatgpt",
-        "views": 2007441,
-        "channel": "Career with Pooja "
-      },
-      {
-        "title": "ChatGPT Biggest Exam hack 📖🤯 #ai #aiwebsites #chatgpt #exam #study # #marketing #hack",
-        "views": 294416,
-        "channel": "Marketing ka Thekedar "
-      }
-    ],
+    "tool": "NotebookLM",
+    "topic": "Study for an exam from your own notes with NotebookLM",
+    "pain_hook": "Cramming the night before again",
+    "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Mon 28 Dec",
-      "date": "2026-12-28",
+      "day": "Tue 29 Dec",
+      "date": "2026-12-29",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "learn any language with ai conversations",
-      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Learn any language with AI conversations",
+      "backlog_key": "study for an exam from your own notes with notebooklm",
+      "why": "Backlog #34 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Study for an exam from your own notes with NotebookLM",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Learn any language with AI conversations",
-      "angle": "Full walkthrough: from the pain ('Not speaking after months') to a working result",
-      "title": "Learn any language with AI conversations"
+      "topic": "Study for an exam from your own notes with NotebookLM",
+      "angle": "Full walkthrough: from the pain ('Cramming the night before again') to a working result",
+      "title": "Study for an exam from your own notes with NotebookLM"
     },
     {
-      "day": "Mon 28 Dec",
-      "date": "2026-12-28",
+      "day": "Tue 29 Dec",
+      "date": "2026-12-29",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "learn any language with ai conversations",
-      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Learn any language with AI conversations",
+      "backlog_key": "study for an exam from your own notes with notebooklm",
+      "why": "Backlog #34 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Study for an exam from your own notes with NotebookLM",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Learn any language with AI conversations",
-      "angle": "Pain-point hook: Not speaking after months",
-      "title": "Not speaking after months",
-      "related_video_title": "Learn any language with AI conversations"
+      "topic": "Study for an exam from your own notes with NotebookLM",
+      "angle": "Pain-point hook: Cramming the night before again",
+      "title": "Cramming the night before again",
+      "related_video_title": "Study for an exam from your own notes with NotebookLM"
     },
     {
-      "day": "Mon 28 Dec",
-      "date": "2026-12-28",
+      "day": "Tue 29 Dec",
+      "date": "2026-12-29",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "learn any language with ai conversations",
-      "why": "Backlog #33 score 85.0 (demand 8, visual 7, pain-CTR 8)",
-      "long_title": "Learn any language with AI conversations",
+      "backlog_key": "study for an exam from your own notes with notebooklm",
+      "why": "Backlog #34 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Study for an exam from your own notes with NotebookLM",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Study 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Study workflow step, day 1 of 7",
-      "title": "Study workflow, day 1/7",
-      "related_video_title": "Learn any language with AI conversations"
+      "topic": "NotebookLM 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable NotebookLM workflow step, day 1 of 7",
+      "title": "NotebookLM workflow, day 1/7",
+      "related_video_title": "Study for an exam from your own notes with NotebookLM"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
