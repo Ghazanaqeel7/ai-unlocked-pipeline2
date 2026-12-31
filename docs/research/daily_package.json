@@ -1,52 +1,21 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "dossier": {
-    "tool": "Claude",
-    "topic": "Claude connectors: calendar, docs, email",
-    "pain_hook": "Switching apps all day",
-    "evidence": [
-      {
-        "title": "A CLAUDE ENGINEER JUST REVEALED THIS POWERFUL PROMPT! #prompt #promptengineering",
-        "views": 206637,
-        "channel": "Bruno Souza"
-      },
-      {
-        "title": "AI Has A Secret Language We Can't Decipher #AI #claude #openai",
-        "views": 852530,
-        "channel": "Brennen Barney"
-      },
-      {
-        "title": "The 5 Most Installed Claude Skills of 2026",
-        "views": 146169,
-        "channel": "Billy Builds"
-      },
-      {
-        "title": "I Tested 9 Ways to Use Claude Code for Free",
-        "views": 101688,
-        "channel": "Nate Herk | AI Automation"
-      },
-      {
-        "title": "FULL Claude Tutorial For Beginners in 2026! (FULL COURSE)",
-        "views": 1344323,
-        "channel": "Productive Dude"
-      },
-      {
-        "title": "The Ultimate Beginner’s Guide to Claude AI",
-        "views": 4827849,
-        "channel": "Metics Media"
-      }
-    ],
+    "tool": "Resume",
+    "topic": "Tailor a resume to each job with AI",
+    "pain_hook": "Applying and hearing nothing",
+    "evidence": [],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Wed 30 Dec",
-      "date": "2026-12-30",
+      "day": "Thu 31 Dec",
+      "date": "2026-12-31",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude connectors calendar docs email",
-      "why": "Backlog #35 score 84.0 (demand 7, visual 8, pain-CTR 8)",
-      "long_title": "Claude connectors: calendar, docs, email",
+      "backlog_key": "tailor a resume to each job with ai",
+      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Tailor a resume to each job with AI",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -61,18 +30,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Claude connectors: calendar, docs, email",
-      "angle": "Full walkthrough: from the pain ('Switching apps all day') to a working result",
-      "title": "Claude connectors: calendar, docs, email"
+      "topic": "Tailor a resume to each job with AI",
+      "angle": "Full walkthrough: from the pain ('Applying and hearing nothing') to a working result",
+      "title": "Tailor a resume to each job with AI"
     },
     {
-      "day": "Wed 30 Dec",
-      "date": "2026-12-30",
+      "day": "Thu 31 Dec",
+      "date": "2026-12-31",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude connectors calendar docs email",
-      "why": "Backlog #35 score 84.0 (demand 7, visual 8, pain-CTR 8)",
-      "long_title": "Claude connectors: calendar, docs, email",
+      "backlog_key": "tailor a resume to each job with ai",
+      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Tailor a resume to each job with AI",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -83,19 +52,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude connectors: calendar, docs, email",
-      "angle": "Pain-point hook: Switching apps all day",
-      "title": "Switching apps all day",
-      "related_video_title": "Claude connectors: calendar, docs, email"
+      "topic": "Tailor a resume to each job with AI",
+      "angle": "Pain-point hook: Applying and hearing nothing",
+      "title": "Applying and hearing nothing",
+      "related_video_title": "Tailor a resume to each job with AI"
     },
     {
-      "day": "Wed 30 Dec",
-      "date": "2026-12-30",
+      "day": "Thu 31 Dec",
+      "date": "2026-12-31",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "claude connectors calendar docs email",
-      "why": "Backlog #35 score 84.0 (demand 7, visual 8, pain-CTR 8)",
-      "long_title": "Claude connectors: calendar, docs, email",
+      "backlog_key": "tailor a resume to each job with ai",
+      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
+      "long_title": "Tailor a resume to each job with AI",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -106,10 +75,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Claude 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Claude workflow step, day 1 of 7",
-      "title": "Claude workflow, day 1/7",
-      "related_video_title": "Claude connectors: calendar, docs, email"
+      "topic": "Resume 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Resume workflow step, day 1 of 7",
+      "title": "Resume workflow, day 1/7",
+      "related_video_title": "Tailor a resume to each job with AI"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
