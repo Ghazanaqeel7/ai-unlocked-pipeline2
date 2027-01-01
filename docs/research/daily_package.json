@@ -1,21 +1,37 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "dossier": {
-    "tool": "Resume",
-    "topic": "Tailor a resume to each job with AI",
-    "pain_hook": "Applying and hearing nothing",
-    "evidence": [],
+    "tool": "Gemini",
+    "topic": "Make images and edit photos with Gemini",
+    "pain_hook": "Needing a designer for small jobs",
+    "evidence": [
+      {
+        "title": "FREE AI Complete Course in Bangla | ChatGPT, Claude, Gemini, AI Image & Video & More",
+        "views": 534167,
+        "channel": "Rayhan Tanjim"
+      },
+      {
+        "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots",
+        "views": 11059,
+        "channel": "Your AI Guy"
+      },
+      {
+        "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots",
+        "views": 11059,
+        "channel": "Your AI Guy"
+      }
+    ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Thu 31 Dec",
-      "date": "2026-12-31",
+      "day": "Fri 1 Jan",
+      "date": "2027-01-01",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "tailor a resume to each job with ai",
-      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "Tailor a resume to each job with AI",
+      "backlog_key": "make images and edit photos with gemini",
+      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Make images and edit photos with Gemini",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -30,18 +46,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Tailor a resume to each job with AI",
-      "angle": "Full walkthrough: from the pain ('Applying and hearing nothing') to a working result",
-      "title": "Tailor a resume to each job with AI"
+      "topic": "Make images and edit photos with Gemini",
+      "angle": "Full walkthrough: from the pain ('Needing a designer for small jobs') to a working result",
+      "title": "Make images and edit photos with Gemini"
     },
     {
-      "day": "Thu 31 Dec",
-      "date": "2026-12-31",
+      "day": "Fri 1 Jan",
+      "date": "2027-01-01",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "tailor a resume to each job with ai",
-      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "Tailor a resume to each job with AI",
+      "backlog_key": "make images and edit photos with gemini",
+      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Make images and edit photos with Gemini",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -52,19 +68,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Tailor a resume to each job with AI",
-      "angle": "Pain-point hook: Applying and hearing nothing",
-      "title": "Applying and hearing nothing",
-      "related_video_title": "Tailor a resume to each job with AI"
+      "topic": "Make images and edit photos with Gemini",
+      "angle": "Pain-point hook: Needing a designer for small jobs",
+      "title": "Needing a designer for small jobs",
+      "related_video_title": "Make images and edit photos with Gemini"
     },
     {
-      "day": "Thu 31 Dec",
-      "date": "2026-12-31",
+      "day": "Fri 1 Jan",
+      "date": "2027-01-01",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "tailor a resume to each job with ai",
-      "why": "Backlog #36 score 84.0 (demand 9, visual 7, pain-CTR 9)",
-      "long_title": "Tailor a resume to each job with AI",
+      "backlog_key": "make images and edit photos with gemini",
+      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Make images and edit photos with Gemini",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -75,10 +91,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Resume 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Resume workflow step, day 1 of 7",
-      "title": "Resume workflow, day 1/7",
-      "related_video_title": "Tailor a resume to each job with AI"
+      "topic": "Gemini 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable Gemini workflow step, day 1 of 7",
+      "title": "Gemini workflow, day 1/7",
+      "related_video_title": "Make images and edit photos with Gemini"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
