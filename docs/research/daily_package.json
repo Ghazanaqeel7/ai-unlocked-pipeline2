@@ -1,37 +1,46 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "dossier": {
-    "tool": "Gemini",
-    "topic": "Make images and edit photos with Gemini",
-    "pain_hook": "Needing a designer for small jobs",
+    "tool": "n8n",
+    "topic": "Auto-post content from one idea to 5 platforms",
+    "pain_hook": "Posting manually everywhere",
     "evidence": [
       {
-        "title": "FREE AI Complete Course in Bangla | ChatGPT, Claude, Gemini, AI Image & Video & More",
-        "views": 534167,
-        "channel": "Rayhan Tanjim"
+        "title": "Stop Learning n8n in 2026...Learn THIS Instead",
+        "views": 550244,
+        "channel": "Nate Herk | AI Automation"
       },
       {
-        "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots",
-        "views": 11059,
-        "channel": "Your AI Guy"
+        "title": "n8n Just Made an AI Agent (and It's Open Source)",
+        "views": 3582051,
+        "channel": "NetworkChuck"
       },
       {
-        "title": "Claude 6.0 LEAKED?! AI Quantum Scares, HUGE Gemini Breakthrough, Gemini Bots",
-        "views": 11059,
-        "channel": "Your AI Guy"
+        "title": "n8n Just Made an AI Agent (and It's Open Source)",
+        "views": 3582051,
+        "channel": "NetworkChuck"
+      },
+      {
+        "title": "Build Your First AI Automation in n8n (No Code)"
+      },
+      {
+        "title": "Stop copy-pasting between apps (n8n)"
+      },
+      {
+        "title": "n8n workflow, day 1/7: the trigger"
       }
     ],
     "note": "Fact-check against the official docs/changelog before scripting. Evidence = titles that mention the tool, not claims."
   },
   "items": [
     {
-      "day": "Fri 1 Jan",
-      "date": "2027-01-01",
+      "day": "Sat 2 Jan",
+      "date": "2027-01-02",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "make images and edit photos with gemini",
-      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
-      "long_title": "Make images and edit photos with Gemini",
+      "backlog_key": "auto post content from one idea to 5 platforms",
+      "why": "Backlog #38 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Auto-post content from one idea to 5 platforms",
       "slot": "long",
       "format": "long",
       "slot_pkt": "19:00",
@@ -46,18 +55,18 @@
         ],
         "rehook_every": 30
       },
-      "topic": "Make images and edit photos with Gemini",
-      "angle": "Full walkthrough: from the pain ('Needing a designer for small jobs') to a working result",
-      "title": "Make images and edit photos with Gemini"
+      "topic": "Auto-post content from one idea to 5 platforms",
+      "angle": "Full walkthrough: from the pain ('Posting manually everywhere') to a working result",
+      "title": "Auto-post content from one idea to 5 platforms"
     },
     {
-      "day": "Fri 1 Jan",
-      "date": "2027-01-01",
+      "day": "Sat 2 Jan",
+      "date": "2027-01-02",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "make images and edit photos with gemini",
-      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
-      "long_title": "Make images and edit photos with Gemini",
+      "backlog_key": "auto post content from one idea to 5 platforms",
+      "why": "Backlog #38 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Auto-post content from one idea to 5 platforms",
       "slot": "short_pain",
       "format": "short",
       "slot_pkt": "07:30",
@@ -68,19 +77,19 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Make images and edit photos with Gemini",
-      "angle": "Pain-point hook: Needing a designer for small jobs",
-      "title": "Needing a designer for small jobs",
-      "related_video_title": "Make images and edit photos with Gemini"
+      "topic": "Auto-post content from one idea to 5 platforms",
+      "angle": "Pain-point hook: Posting manually everywhere",
+      "title": "Posting manually everywhere",
+      "related_video_title": "Auto-post content from one idea to 5 platforms"
     },
     {
-      "day": "Fri 1 Jan",
-      "date": "2027-01-01",
+      "day": "Sat 2 Jan",
+      "date": "2027-01-02",
       "status": "planned",
       "package": "d1",
-      "backlog_key": "make images and edit photos with gemini",
-      "why": "Backlog #37 score 83.0 (demand 8, visual 9, pain-CTR 8)",
-      "long_title": "Make images and edit photos with Gemini",
+      "backlog_key": "auto post content from one idea to 5 platforms",
+      "why": "Backlog #38 score 83.0 (demand 8, visual 9, pain-CTR 8)",
+      "long_title": "Auto-post content from one idea to 5 platforms",
       "slot": "short_series",
       "format": "short",
       "slot_pkt": "21:30",
@@ -91,10 +100,10 @@
         ],
         "rehook_every": 10
       },
-      "topic": "Gemini 7-day workflow: day 1/7 of the series",
-      "angle": "One repeatable Gemini workflow step, day 1 of 7",
-      "title": "Gemini workflow, day 1/7",
-      "related_video_title": "Make images and edit photos with Gemini"
+      "topic": "n8n 7-day workflow: day 1/7 of the series",
+      "angle": "One repeatable n8n workflow step, day 1 of 7",
+      "title": "n8n workflow, day 1/7",
+      "related_video_title": "Auto-post content from one idea to 5 platforms"
     }
   ],
   "link_rule": "Shorts: meta.related_video_title = long title; pinned_comment bridges to the long (use {LONG_URL})."
